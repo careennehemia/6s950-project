@@ -1,0 +1,10 @@
+anthropic>=2.8
+openai  # only for LLM_BASE_URL (self-hosted vLLM); vllm already installs it
+pandas
+matplotlib
+pytest
+numpy
+scikit-learn
+torch  # concept memory (concept_memory.py); CPU is enough
+sentence-transformers==6.2.0
+tiktoken==0.14.0  # memory budget: real token counts (memory.py)

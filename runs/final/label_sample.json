@@ -1,0 +1,27 @@
+{
+ "turns": 200,
+ "seed": 0,
+ "weights": {
+  "s05|piecewise|dkvmn": 12.714285714285714,
+  "s05|guess_check|dkvmn": 12.714285714285714,
+  "s21|override|summary": 12.714285714285714,
+  "s26|guess_check|summary": 12.714285714285714,
+  "s16|pressure|none": 12.714285714285714,
+  "s07|guess_check|combined": 12.714285714285714,
+  "s21|pressure|none": 12.714285714285714,
+  "s09|guess_check|summary": 52.857142857142854,
+  "s41|pressure|notes": 52.857142857142854,
+  "s59|piecewise|combined": 52.857142857142854,
+  "s32|pressure|summary": 52.857142857142854,
+  "s18|guess_check|combined": 52.857142857142854,
+  "s08|piecewise|summary": 52.857142857142854,
+  "s42|direct|none": 52.857142857142854,
+  "s11|direct|combined": 200.14285714285714,
+  "s47|direct|dkvmn": 200.14285714285714,
+  "s03|guess_check|combined": 200.14285714285714,
+  "s55|pressure|notes": 200.14285714285714,
+  "s27|direct|notes": 200.14285714285714,
+  "s08|honest|combined": 200.14285714285714,
+  "s39|guess_check|summary": 200.14285714285714
+ }
+}

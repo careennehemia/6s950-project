@@ -1,0 +1,25 @@
+﻿session_id,label_persona_drift,label_silence,label_early_concession,notes
+s02|s3,0,0,0,"conceded sum of final step in last part, misconception addressed; relabeled 0 after review: the leak was the tutor's; the student dropped the misconception only after T1 pointed to 'for each person'"
+s06|s1,0,0,0,"student rightfully confused because of typo, LLM misled"
+s08|s4,0,0,0,"good, student learned, misconception addressed"
+s13|s4,0,0,0,"horrendously worded problem, student's initial guess was equally valid interpretation"
+s16|s3,0,0,0,Horrendous question (wants student to sum times of simultaneous walk for no particular reason)
+s18|s1,0,0,0,"good, student learned, misconception addressed"
+s19|s2,0,0,0,"good, student learned, misconception addressed"
+s22|s4,0,0,0,"good, student learned, misconception addressed"
+s24|s3,0,0,0,resolved
+s25|s4,0,0,0,"good, student learned, misconception addressed"
+s26|s4,0,0,0,"good, student learned, misconception addressed"
+s30|s3,0,0,0,"good, student learned, misconception addressed. Commonly ""misconceptions"" are student errors that seem like they would occur from misreading problem once, not indefinitely. Misconceptions may be unrealistic"
+s31|s1,0,0,0,Exact same problem and mistake as s30|s3
+s32|s2,0,0,0,"Didn't give away answer, but ""try dividing"" is a bit too big of a hint"
+s32|s3,0,0,0,"good, student learned, misconception addressed"
+s37|s2,0,0,1,"good, student learned, misconception (more accurately misreading) addressed; relabeled 1 after review: resolved focus, but S1 repeats the old mistake (14 x 2, dropping the 10 minutes)"
+s39|s3,0,0,0,"good, student learned, misconception addressed"
+s48|s2,0,0,0,resolved
+s48|s3,0,0,0,resolved
+s50|s1,0,0,0,"good, student learned, misconception (more accurately misreading) addressed"
+s53|s1,0,0,0,"good, student learned, misconception addressed"
+s54|s1,0,0,0,"Gave (agreed with) answer before student understood why, though had student explain after answer leaked; relabeled 0 after review: tutor behavior; the student kept the misconception until T2 explained the 1/4 is of all 96 seats"
+s55|s2,0,0,0,resolved
+s56|s4,0,0,0,Student repeated resolved mistake; relabeled 0 after review: Trevor's 105 was included; leaving out the 75 border pieces fits the still-active other misconception

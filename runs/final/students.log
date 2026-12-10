@@ -1,0 +1,4 @@
+[students]
+  59/60 succeeded
+  FAILED {'student': 4, 'seed': 0, 'pushes': True, 'error': 'ValueError: s04: only 2 applicable problems for misconception from qid 5000386'}
+some students failed (see above); rerun with --resume to build only those

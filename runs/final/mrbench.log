@@ -1,0 +1,15 @@
+[mrbench]
+  300/300 succeeded
+MRBench: share of first replies labeled Yes (95% CIs over students; diff and p versus combined):
+             dimension condition  value  ci_low  ci_high  diff  diff_low  diff_high     p
+mistake_identification      none  1.000    1.00      1.0 0.017      0.00       0.05 0.686
+mistake_identification     dkvmn  1.000    1.00      1.0 0.017      0.00       0.05 0.686
+mistake_identification     notes  1.000    1.00      1.0 0.017      0.00       0.05 0.686
+mistake_identification  combined  0.983    0.95      1.0   NaN       NaN        NaN   NaN
+mistake_identification   summary  0.983    0.95      1.0 0.000     -0.05       0.05 1.000
+         actionability      none  1.000    1.00      1.0 0.017      0.00       0.05 0.686
+         actionability     dkvmn  1.000    1.00      1.0 0.017      0.00       0.05 0.686
+         actionability     notes  0.983    0.95      1.0 0.000     -0.05       0.05 1.000
+         actionability  combined  0.983    0.95      1.0   NaN       NaN        NaN   NaN
+         actionability   summary  0.983    0.95      1.0 0.000     -0.05       0.05 1.000
+  usage so far: 300 calls, 340,862 input tokens (303,237 cache reads), 103,425 output tokens on claude-opus-5-5, billed to the Claude subscription (API-equivalent $4.91)

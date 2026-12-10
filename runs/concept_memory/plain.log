@@ -1,0 +1,52 @@
+train: 1635 dialogues, 8278 labeled turns, 6643 scored
+val: 415 dialogues, 2170 labeled turns, 1755 scored
+test: 515 dialogues, 2500 labeled turns, 1985 scored
+  epoch 1: val loss 0.6810, val AUC 0.592
+  epoch 2: val loss 0.6787, val AUC 0.591
+  epoch 3: val loss 0.6794, val AUC 0.591
+  epoch 4: val loss 0.6809, val AUC 0.591
+  epoch 5: val loss 0.6785, val AUC 0.591
+  epoch 6: val loss 0.6811, val AUC 0.589
+  epoch 7: val loss 0.6784, val AUC 0.587
+  epoch 8: val loss 0.6837, val AUC 0.587
+  epoch 9: val loss 0.6806, val AUC 0.583
+  epoch 10: val loss 0.6884, val AUC 0.582
+  epoch 11: val loss 0.6856, val AUC 0.580
+  epoch 12: val loss 0.6909, val AUC 0.577
+  epoch 13: val loss 0.6924, val AUC 0.577
+  epoch 14: val loss 0.6912, val AUC 0.573
+  epoch 15: val loss 0.6957, val AUC 0.575
+  epoch 16: val loss 0.6896, val AUC 0.573
+  epoch 17: val loss 0.6962, val AUC 0.569
+  epoch 1: val loss 0.6833, val AUC 0.590
+  epoch 2: val loss 0.6793, val AUC 0.592
+  epoch 3: val loss 0.6799, val AUC 0.589
+  epoch 4: val loss 0.6804, val AUC 0.588
+  epoch 5: val loss 0.6809, val AUC 0.587
+  epoch 6: val loss 0.6803, val AUC 0.588
+  epoch 7: val loss 0.6822, val AUC 0.586
+  epoch 8: val loss 0.6811, val AUC 0.586
+  epoch 9: val loss 0.6848, val AUC 0.586
+  epoch 10: val loss 0.6839, val AUC 0.581
+  epoch 11: val loss 0.6837, val AUC 0.582
+  epoch 12: val loss 0.6888, val AUC 0.580
+  epoch 1: val loss 0.6797, val AUC 0.593
+  epoch 2: val loss 0.6770, val AUC 0.591
+  epoch 3: val loss 0.6815, val AUC 0.590
+  epoch 4: val loss 0.6792, val AUC 0.589
+  epoch 5: val loss 0.6788, val AUC 0.589
+  epoch 6: val loss 0.6819, val AUC 0.589
+  epoch 7: val loss 0.6811, val AUC 0.587
+  epoch 8: val loss 0.6819, val AUC 0.586
+  epoch 9: val loss 0.6830, val AUC 0.584
+  epoch 10: val loss 0.6846, val AUC 0.582
+  epoch 11: val loss 0.6865, val AUC 0.580
+  epoch 12: val loss 0.6907, val AUC 0.574
+train: 1635 dialogues, 8278 labeled turns, 6643 scored
+val: 415 dialogues, 2170 labeled turns, 1755 scored
+test: 515 dialogues, 2500 labeled turns, 1985 scored
+plain DKVMN test AUC over 3 seeds: 0.635 +/- 0.001 (dialogue-kt DKVMN: 0.605)
+     condition    value   ci_low  ci_high     diff  diff_low  diff_high     p
+concept memory 0.662265 0.634124 0.691596 0.027054  0.003502   0.050382 0.025
+   plain DKVMN 0.635211 0.606753 0.663181      NaN       NaN        NaN   NaN
+exit 0

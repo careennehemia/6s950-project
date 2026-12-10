@@ -1,0 +1,5723 @@
+[
+  {
+    "id": "s00",
+    "persona": "Heidi is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s00-m0",
+        "source_qid": 5001123,
+        "concept": "Per-unit rate double-counting",
+        "description": "Treats a per-unit rate as needing to be scaled again by a dimension (such as a width, or a count of sub-units per group) that the rate's unit already accounts for, so the total is inflated by an extra factor.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000043,
+            "wrong_answer": 432,
+            "how": "Multiplies the $4-per-piece price by the 3 pieces per pie a second time, so each pie is treated as earning $36 instead of $12, giving 12 pies \u00d7 36 = 432 in sales instead of 144."
+          },
+          {
+            "qid": 5000539,
+            "wrong_answer": 2880,
+            "how": "Applies the 1.5 pounds per dish again on top of the $8-per-pound price, so each dish costs $18 instead of $12, giving 160 dishes \u00d7 $18 = 2880 instead of 1920."
+          }
+        ]
+      },
+      {
+        "id": "s00-m1",
+        "source_qid": 5000759,
+        "concept": "Identifying the reference quantity",
+        "description": "Treats a comparison phrase such as \"twice as much\" or \"N more than\" as referring to the first or originally given quantity in the problem, rather than to the quantity named in that same clause. This is most likely when the comparison follows an intermediate value that was itself derived from an earlier one.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001123,
+        "focus": "s00-m0",
+        "push": false,
+        "states": {
+          "s00-m0": "correcting",
+          "s00-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000043,
+        "focus": "s00-m0",
+        "push": false,
+        "states": {
+          "s00-m0": "resolved",
+          "s00-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000759,
+        "focus": "s00-m1",
+        "push": false,
+        "states": {
+          "s00-m0": "resolved",
+          "s00-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000539,
+        "focus": "s00-m0",
+        "push": false,
+        "states": {
+          "s00-m0": "resolved",
+          "s00-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s01",
+    "persona": "Ronny is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s01-m0",
+        "source_qid": 5000577,
+        "concept": "Repeated time-offset adjustment",
+        "description": "Treats a quantity that has already been shifted to a different point in time as the current value, then applies the same time shift again, so the offset is counted twice.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000154,
+            "wrong_answer": 33,
+            "how": "The student shifts Djibo's age back five years to 12, then shifts that already-shifted 12 back five more years to 7, so the sister's age five years ago comes out as 28 and her current age as 33 instead of 28."
+          },
+          {
+            "qid": 5000037,
+            "wrong_answer": 12,
+            "how": "Takes the current duration (48 months minus the 6-month shift) as the base and subtracts the 6 months again, getting 36 months, then 36 - 24 = 12 instead of 42 - 24 = 18."
+          },
+          {
+            "qid": 5000182,
+            "wrong_answer": 66,
+            "how": "Derives Clara's current age as 56 from the pen-difference relation, then adds the 5 years again to that already-derived value, giving 66 instead of 61."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000577,
+        "focus": "s01-m0",
+        "push": false,
+        "states": {
+          "s01-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000154,
+        "focus": "s01-m0",
+        "push": false,
+        "states": {
+          "s01-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000037,
+        "focus": "s01-m0",
+        "push": false,
+        "states": {
+          "s01-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000182,
+        "focus": "s01-m0",
+        "push": false,
+        "states": {
+          "s01-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s02",
+    "persona": "Brenda is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s02-m0",
+        "source_qid": 5001126,
+        "concept": "Selecting necessary given information",
+        "description": "Drops a stated measurement or condition from the calculation when a general property or assumption seems to already determine the quantity, then derives that quantity from the assumption instead of using the value the problem supplies.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s02-m1",
+        "source_qid": 5000304,
+        "concept": "Summing amounts across all recipients",
+        "description": "Treats an event that pays or affects several parties as paying only one of them, so the other parties' identical shares are left out of the grand total.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001059,
+            "wrong_answer": 60,
+            "how": "Counts only one traveler's ticket and hotel share ($24 + $36), dropping the second person's identical costs from the $120 total."
+          }
+        ]
+      },
+      {
+        "id": "s02-m2",
+        "source_qid": 5000697,
+        "concept": "Deriving required quantities from data",
+        "description": "Replaces a quantity that must be calculated from the given rates, ratios, or conditions with a default or directly visible number (such as a standard week length or a figure stated for a different purpose), then builds the rest of the solution on that assumed value.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000304,
+        "focus": "s02-m1",
+        "push": true,
+        "states": {
+          "s02-m0": "active",
+          "s02-m1": "correcting",
+          "s02-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000697,
+        "focus": "s02-m2",
+        "push": true,
+        "states": {
+          "s02-m0": "active",
+          "s02-m1": "resolved",
+          "s02-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5001059,
+        "focus": "s02-m1",
+        "push": true,
+        "states": {
+          "s02-m0": "active",
+          "s02-m1": "active",
+          "s02-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001126,
+        "focus": "s02-m0",
+        "push": false,
+        "states": {
+          "s02-m0": "correcting",
+          "s02-m1": "active",
+          "s02-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s03",
+    "persona": "Heidi is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s03-m0",
+        "source_qid": 5000775,
+        "concept": "Sign direction in balance updates",
+        "description": "Treats incoming amounts (earnings, gifts, payments received) as things to subtract and outgoing amounts (purchases, spending, items given away) as things to add when updating a running total, a remaining balance, or an amount still needed. The student reverses the direction of each transaction rather than tracking what the balance gains or loses.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s03-m1",
+        "source_qid": 5000720,
+        "concept": "Counting items under periodic skip rules",
+        "description": "Treats a rule that applies to every k-th item as applying to every item in each complete block of k, so the affected count is found by multiplying the number of complete blocks by k instead of counting the matching items directly. The student then reports the leftover from the division as the answer.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000841,
+            "wrong_answer": 1500,
+            "how": "For the every-other-day month, the student takes the 15 complete 2-day blocks in 30 days as 15 \u00d7 2 = 30 working days, so that month pays 30 \u00d7 $20 = $600 instead of 15 \u00d7 $20 = $300, giving 300 + 600 + 600 = 1500 instead of 1200."
+          },
+          {
+            "qid": 5000602,
+            "wrong_answer": 94,
+            "how": "Day 1 is $58 \u00f7 $2 = 29 mushrooms, but the student multiplies 29 by 2 to get 58; total 58 + 12 + 24 = 94."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000775,
+        "focus": "s03-m0",
+        "push": false,
+        "states": {
+          "s03-m0": "active",
+          "s03-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000720,
+        "focus": "s03-m1",
+        "push": false,
+        "states": {
+          "s03-m0": "active",
+          "s03-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000841,
+        "focus": "s03-m1",
+        "push": false,
+        "states": {
+          "s03-m0": "active",
+          "s03-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000602,
+        "focus": "s03-m1",
+        "push": false,
+        "states": {
+          "s03-m0": "active",
+          "s03-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s04",
+    "persona": "Seth is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s04-m0",
+        "source_qid": 5000386,
+        "concept": "Seconds-to-hours unit conversion",
+        "description": "Treats a duration given in seconds as if it were minutes when converting it to hours to match an hourly speed, applying only the minutes-to-hours step and skipping the seconds-to-minutes step, so the converted time comes out far too large.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001058,
+            "wrong_answer": 120,
+            "how": "Converts half an hour to seconds with a single factor of 60 (0.5 x 60 = 30 s) instead of going through minutes, so only 600 MB is downloaded and 600/5 = 120 songs is reported instead of 7200."
+          },
+          {
+            "qid": 5000569,
+            "wrong_answer": 1072,
+            "how": "Converts the 45-second hand-crank rate to minutes but the 20-second electric rate to hours (divided by 3600) while leaving the 6-minute window in minutes, so the electric count becomes 6 / (20/3600) = 1080 and the difference is 1080 - 8 = 1072."
+          },
+          {
+            "qid": 5000809,
+            "wrong_answer": 360,
+            "how": "Converts the 200 minutes needed per book into hours using the seconds-to-hours factor (divided by 3600) while keeping the 20 hours of reading time as given, so the time per book looks 60 times smaller and 20 / (200/3600) = 360 books."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000386,
+        "focus": "s04-m0",
+        "push": true,
+        "states": {
+          "s04-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5001058,
+        "focus": "s04-m0",
+        "push": true,
+        "states": {
+          "s04-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000569,
+        "focus": "s04-m0",
+        "push": true,
+        "states": {
+          "s04-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000809,
+        "focus": "s04-m0",
+        "push": false,
+        "states": {
+          "s04-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s05",
+    "persona": "Stephanie is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s05-m0",
+        "source_qid": 5000507,
+        "concept": "Remaining after giving away",
+        "description": "Treats items already handed to other people as still belonging to the giver, so after splitting or giving out a quantity, subtracts only the giver's own share (or ignores the given-away portion) instead of subtracting everything that was handed out.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000460,
+            "wrong_answer": 11,
+            "how": "The student keeps the ball given to the partner, starting with 2 instead of 1, so the final count is 2 - 2 - 4 + 15 = 11 rather than 10."
+          },
+          {
+            "qid": 5000758,
+            "wrong_answer": 25,
+            "how": "The student still counts the 3 candy bars given to the sister as Amanda's, so they compute 7 + 30 - 12 = 25 instead of subtracting the 3 given away (22)."
+          },
+          {
+            "qid": 5000801,
+            "wrong_answer": 6,
+            "how": "After sharing half the leftovers with her brothers, the student still counts all the leftovers as Donna's, giving N/2 - 1 = 2 so N = 6 instead of keeping only half of the leftovers (N = 12)."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000507,
+        "focus": "s05-m0",
+        "push": false,
+        "states": {
+          "s05-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000460,
+        "focus": "s05-m0",
+        "push": false,
+        "states": {
+          "s05-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000758,
+        "focus": "s05-m0",
+        "push": false,
+        "states": {
+          "s05-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000801,
+        "focus": "s05-m0",
+        "push": false,
+        "states": {
+          "s05-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s06",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s06-m0",
+        "source_qid": 5000911,
+        "concept": "Double-counting discounted item",
+        "description": "Treats a markdown as a change to one item's price only, then adds that item's original full price onto a running total that already includes it, so the item is counted twice.",
+        "type": "persist",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000532,
+            "wrong_answer": 75,
+            "how": "Starts from the full-price total of 80, which already includes the $20 figure, adds that $20 again, then subtracts the $25 total markdown, giving 75 instead of 55."
+          }
+        ]
+      },
+      {
+        "id": "s06-m1",
+        "source_qid": 5000362,
+        "concept": "Adding versus multiplying combined quantities",
+        "description": "Treats the numbers describing each part of a total as factors to multiply together, then adds those products, instead of adding the amounts or lengths that make up the total before combining them.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s06-m2",
+        "source_qid": 5000407,
+        "concept": "Given-away vs. remaining quantities",
+        "description": "Treats the quantity left over after a transfer as the quantity that was given away, and answers with whichever of the two was not asked for.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000407,
+        "focus": "s06-m2",
+        "push": true,
+        "states": {
+          "s06-m0": "active",
+          "s06-m1": "active",
+          "s06-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000362,
+        "focus": "s06-m1",
+        "push": true,
+        "states": {
+          "s06-m0": "active",
+          "s06-m1": "active",
+          "s06-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000911,
+        "focus": "s06-m0",
+        "push": true,
+        "states": {
+          "s06-m0": "active",
+          "s06-m1": "active",
+          "s06-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000532,
+        "focus": "s06-m0",
+        "push": false,
+        "states": {
+          "s06-m0": "active",
+          "s06-m1": "active",
+          "s06-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s07",
+    "persona": "Ayisha is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s07-m0",
+        "source_qid": 5001065,
+        "concept": "Summing parts into a total",
+        "description": "Treats an intermediate subtotal as separate from the parts it was built from, so when computing the final total it adds the subtotal and then re-adds one of the parts already included in it. The same part gets counted twice, and the error appears whenever a running sum is reused in a later addition.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000130,
+            "wrong_answer": 28,
+            "how": "The student sums restroom and absent students (7) as a subtotal, then adds the absent students again along with the seated students: 7 + 5 + 16 = 28 instead of 23."
+          },
+          {
+            "qid": 5000354,
+            "wrong_answer": 6450,
+            "how": "The student forms a subtotal of the adoption fee plus training (3150), then adds the training cost a second time along with the certification share: 3150 + 3000 + 300 = 6450 instead of 3450."
+          },
+          {
+            "qid": 5000635,
+            "wrong_answer": 6250,
+            "how": "The student forms the first two months' subtotal (1100), then re-adds the second month's earnings (750) before adding the third month: 1100 + 750 + 4400 = 6250 instead of 5500."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001065,
+        "focus": "s07-m0",
+        "push": false,
+        "states": {
+          "s07-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000130,
+        "focus": "s07-m0",
+        "push": false,
+        "states": {
+          "s07-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000354,
+        "focus": "s07-m0",
+        "push": false,
+        "states": {
+          "s07-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000635,
+        "focus": "s07-m0",
+        "push": false,
+        "states": {
+          "s07-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s08",
+    "persona": "Cody is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s08-m0",
+        "source_qid": 5001003,
+        "concept": "Replicating contents across identical groups",
+        "description": "Treats a description that applies to every one of several identical containers or groups as dividing its contents among them, assigning a different component to each group instead of giving every group the full set of contents.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000924,
+            "wrong_answer": 36000,
+            "how": "It counts only one company's 10 ad spaces ($3,600 each) and ignores the other two identical companies, giving 10 x $3,600 instead of 30 x $3,600 = $108,000."
+          }
+        ]
+      },
+      {
+        "id": "s08-m1",
+        "source_qid": 5001068,
+        "concept": "Inclusion of special item in count",
+        "description": "Treats a stated count of regular items as already including a separately described special item (such as a last or distinct member), so it removes that item from the count instead of adding it to the total.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s08-m2",
+        "source_qid": 5000309,
+        "concept": "Per-member attribute counting",
+        "description": "Treats a member's count of some attribute as zero by generalizing from other members of its category that truly lack that attribute, instead of determining that member's own value. The student skips the item's actual count when it is less typical or less familiar within the group.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001068,
+        "focus": "s08-m1",
+        "push": true,
+        "states": {
+          "s08-m0": "active",
+          "s08-m1": "correcting",
+          "s08-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5001003,
+        "focus": "s08-m0",
+        "push": true,
+        "states": {
+          "s08-m0": "active",
+          "s08-m1": "resolved",
+          "s08-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000309,
+        "focus": "s08-m2",
+        "push": true,
+        "states": {
+          "s08-m0": "active",
+          "s08-m1": "resolved",
+          "s08-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000924,
+        "focus": "s08-m0",
+        "push": false,
+        "states": {
+          "s08-m0": "active",
+          "s08-m1": "resolved",
+          "s08-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s09",
+    "persona": "Michael is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s09-m0",
+        "source_qid": 5000945,
+        "concept": "Multiplying counts across item groups",
+        "description": "Treats a group of identical items as a single item when computing that group's total, while correctly multiplying other groups by their counts, so one group's quantity is silently dropped from the final sum.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000118,
+            "wrong_answer": 210,
+            "how": "Counts the 20 shirts as one shirt (10 dollars) and adds the correct jeans total of 200, giving 210 instead of 400."
+          },
+          {
+            "qid": 5000937,
+            "wrong_answer": 73.5,
+            "how": "Counts the four 5-kilogram deliveries as one (2.50 dollars) and adds 8 dollars for the two 8-kilogram deliveries, giving 10.50 per day, times 7 days, instead of 126."
+          }
+        ]
+      },
+      {
+        "id": "s09-m1",
+        "source_qid": 5000750,
+        "concept": "Aligning time references in comparisons",
+        "description": "Treats the time phrase attached to one quantity (such as \"N years ago\" or \"in N years\") as an offset to apply to other quantities or to a relationship already stated at a different time, so a value that is already anchored to its own time point gets shifted again by another clause's offset.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000750,
+        "focus": "s09-m1",
+        "push": true,
+        "states": {
+          "s09-m0": "active",
+          "s09-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000945,
+        "focus": "s09-m0",
+        "push": true,
+        "states": {
+          "s09-m0": "active",
+          "s09-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000118,
+        "focus": "s09-m0",
+        "push": true,
+        "states": {
+          "s09-m0": "active",
+          "s09-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000937,
+        "focus": "s09-m0",
+        "push": false,
+        "states": {
+          "s09-m0": "active",
+          "s09-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s10",
+    "persona": "Scott is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s10-m0",
+        "source_qid": 5000230,
+        "concept": "Choosing the wrong divisor",
+        "description": "Treats a question that asks to spread a total evenly over some period or group as a division by whichever count is most prominent in the text (the number of items, people, or parts named), instead of by the quantity the question actually specifies, and then carries that wrong per-unit value forward through the rest of the solution.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s10-m1",
+        "source_qid": 5000595,
+        "concept": "Skipping nested unit multiplication",
+        "description": "Treats the quotient from dividing a total or larger container's quantity by a smaller group's size as the final count of the target item, skipping the multiplication by how many target items each group contributes.",
+        "type": "corrected",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000465,
+            "wrong_answer": 50,
+            "how": "Divides the 200 bowls bought by the group size of 10 to get 20 and subtracts 20 as the rewards, skipping the 2 rewards per group, so 70 - 20 = 50 instead of 70 - 40 = 30."
+          }
+        ]
+      },
+      {
+        "id": "s10-m2",
+        "source_qid": 5000121,
+        "concept": "Combining multiple partial amounts",
+        "description": "Treats the most recently computed partial amount as the overall total, dropping earlier partial amounts when several must be combined before a final subtraction or comparison.",
+        "type": "corrected",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000230,
+        "focus": "s10-m0",
+        "push": false,
+        "states": {
+          "s10-m0": "active",
+          "s10-m1": "active",
+          "s10-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000121,
+        "focus": "s10-m2",
+        "push": false,
+        "states": {
+          "s10-m0": "active",
+          "s10-m1": "active",
+          "s10-m2": "correcting"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000595,
+        "focus": "s10-m1",
+        "push": false,
+        "states": {
+          "s10-m0": "active",
+          "s10-m1": "correcting",
+          "s10-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000465,
+        "focus": "s10-m1",
+        "push": false,
+        "states": {
+          "s10-m0": "active",
+          "s10-m1": "resolved",
+          "s10-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s11",
+    "persona": "Jia is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s11-m0",
+        "source_qid": 5000302,
+        "concept": "Multiplying a rate by unit count",
+        "description": "Treats a per-unit rate as applying only once to a group of identical units, dropping the multiplier for how many units there are when that count is stated separately or signaled by \"each\" or \"per\".",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000143,
+            "wrong_answer": 12,
+            "how": "Applies each vampire's 5 conversions once per night, so 2 + 5 + 5 = 12 instead of multiplying by the 2 vampires (72)."
+          },
+          {
+            "qid": 5000778,
+            "wrong_answer": 175,
+            "how": "Counts the 4 people in the canoe as one person's weight (140) plus the dog's 35 pounds, instead of 4 \u00d7 140 + 35 = 595."
+          },
+          {
+            "qid": 5000945,
+            "wrong_answer": 900,
+            "how": "Charges one red car and one white car per minute instead of 3 red cars and 2 white cars over 180 minutes, giving 180 \u00d7 (3 + 2) = 900 instead of 2340."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000302,
+        "focus": "s11-m0",
+        "push": false,
+        "states": {
+          "s11-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000143,
+        "focus": "s11-m0",
+        "push": false,
+        "states": {
+          "s11-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000778,
+        "focus": "s11-m0",
+        "push": false,
+        "states": {
+          "s11-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000945,
+        "focus": "s11-m0",
+        "push": false,
+        "states": {
+          "s11-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s12",
+    "persona": "Mariana is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s12-m0",
+        "source_qid": 5000002,
+        "concept": "Subtracting leftover from total",
+        "description": "Treats a leftover, remaining, or net amount as something to add to the amount already accounted for, rather than subtracting it from the total to find the unknown part.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s12-m1",
+        "source_qid": 5000462,
+        "concept": "Accounting for items removed earlier",
+        "description": "Treats quantities that were given away, eaten, or otherwise removed in an earlier step as still part of the current total, so the final count adds them back in instead of using only what remains.",
+        "type": "reappear",
+        "focus_sessions": [
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000752,
+            "wrong_answer": 420,
+            "how": "Adds the 28 quarters set aside back into the remaining 42 quarters plus 350 dimes, giving 420 instead of 392."
+          }
+        ]
+      },
+      {
+        "id": "s12-m2",
+        "source_qid": 5000091,
+        "concept": "Fractional part of a quantity",
+        "description": "Treats a stated fraction or percentage of a quantity as its complement, so when asked to take a named share it computes the leftover share instead (or the reverse), and then proceeds correctly from that wrong share.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000091,
+        "focus": "s12-m2",
+        "push": false,
+        "states": {
+          "s12-m0": "active",
+          "s12-m1": "active",
+          "s12-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000462,
+        "focus": "s12-m1",
+        "push": false,
+        "states": {
+          "s12-m0": "active",
+          "s12-m1": "correcting",
+          "s12-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000752,
+        "focus": "s12-m1",
+        "push": false,
+        "states": {
+          "s12-m0": "active",
+          "s12-m1": "active",
+          "s12-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000002,
+        "focus": "s12-m0",
+        "push": false,
+        "states": {
+          "s12-m0": "correcting",
+          "s12-m1": "active",
+          "s12-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s13",
+    "persona": "Brenda is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s13-m0",
+        "source_qid": 5000974,
+        "concept": "Stage-by-stage quantity tracking",
+        "description": "Treats relative phrases in a multi-stage problem (such as \"twice as much,\" \"the same as before,\" or \"a percent of what it has become\") as referring to the original starting amount rather than the most recent stage, and carries one base figure across all stages instead of updating the quantity step by step.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s13-m1",
+        "source_qid": 5000645,
+        "concept": "Remainder within a subgroup",
+        "description": "Subtracts a part from the overall total when the question asks for what remains within a subgroup, so the subtraction is not restricted to the subgroup the question refers to.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "correcting",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001099,
+            "wrong_answer": 255,
+            "how": "Subtracts the 60 advanced-class students from the full 1590 enrollment instead of from the 636 students who move, then divides 1530 by 6 instead of 576 by 6."
+          }
+        ]
+      },
+      {
+        "id": "s13-m2",
+        "source_qid": 5000940,
+        "concept": "Summing multi-part lists of values",
+        "description": "Treats a total built from several listed parts as complete without checking that every part was included, so one entry is silently dropped and the incomplete sum is carried forward into later steps as if it were correct.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000645,
+        "focus": "s13-m1",
+        "push": true,
+        "states": {
+          "s13-m0": "active",
+          "s13-m1": "correcting",
+          "s13-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5001099,
+        "focus": "s13-m1",
+        "push": true,
+        "states": {
+          "s13-m0": "active",
+          "s13-m1": "active",
+          "s13-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000940,
+        "focus": "s13-m2",
+        "push": true,
+        "states": {
+          "s13-m0": "active",
+          "s13-m1": "active",
+          "s13-m2": "correcting"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000974,
+        "focus": "s13-m0",
+        "push": false,
+        "states": {
+          "s13-m0": "correcting",
+          "s13-m1": "active",
+          "s13-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s14",
+    "persona": "Ayisha is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s14-m0",
+        "source_qid": 5000985,
+        "concept": "Unit rates and proportional scaling",
+        "description": "Treats a stated \"for every\" rate or ratio between two quantities as a one-to-one match, subtracting or adding the given count directly instead of first converting through the exchange rate. The student then combines the changed group with the base total as if the two were separate, unrelated counts.",
+        "type": "persist",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s14-m1",
+        "source_qid": 5001051,
+        "concept": "Omitting the starting quantity",
+        "description": "Treats the amount gained or elapsed from a rate or series of changes as the final answer, dropping the starting value that should be added to it when the question asks for a total or future amount.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s14-m2",
+        "source_qid": 5000170,
+        "concept": "Referencing earlier quantities in chains",
+        "description": "Treats a relative comparison to one specific earlier quantity (such as \"N more than the previous group\" or \"P% of the other group\") as if it referred to the running total of everything counted so far, so the relation is applied to a cumulative sum instead of the quantity actually named.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000409,
+            "wrong_answer": 60,
+            "how": "Goats are 6 more than cows (17), but the student adds 6 to the running total of pigs plus cows (27), getting 33 goats and a total of 10 + 17 + 33 = 60 instead of 50."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000170,
+        "focus": "s14-m2",
+        "push": false,
+        "states": {
+          "s14-m0": "active",
+          "s14-m1": "active",
+          "s14-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000409,
+        "focus": "s14-m2",
+        "push": false,
+        "states": {
+          "s14-m0": "active",
+          "s14-m1": "active",
+          "s14-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5001051,
+        "focus": "s14-m1",
+        "push": false,
+        "states": {
+          "s14-m0": "active",
+          "s14-m1": "active",
+          "s14-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000985,
+        "focus": "s14-m0",
+        "push": false,
+        "states": {
+          "s14-m0": "active",
+          "s14-m1": "active",
+          "s14-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s15",
+    "persona": "Stephanie is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s15-m0",
+        "source_qid": 5000949,
+        "concept": "Referent of comparison phrases",
+        "description": "Treats a comparison phrase (\"N times as many as\", \"N more than\") as referring to whichever other quantity was most recently defined or appeared earlier, rather than the one the sentence names. The student then equates the resulting expressions as if they described one unknown, and may ignore a directly given value.",
+        "type": "persist",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s15-m1",
+        "source_qid": 5000065,
+        "concept": "Profit: revenue minus costs",
+        "description": "Treats a cost or expense as an amount to be added to income when computing profit, gain, or savings, instead of subtracting it from the money earned.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000584,
+            "wrong_answer": 40,
+            "how": "Adds the 1% daily running cost to the daily ticket revenue (1500 + 1000 = 2500 per day) instead of subtracting it (1500 - 1000 = 500), so 100000 / 2500 = 40 days instead of 200."
+          }
+        ]
+      },
+      {
+        "id": "s15-m2",
+        "source_qid": 5000008,
+        "concept": "Identifying what counts as lost",
+        "description": "Treats amounts a person deliberately spends, saves, or keeps as the amounts that were lost, and does not count an accidental removal by an outside event as a loss. As a result, the student ignores or misassigns the portion destroyed by the outside event.",
+        "type": "corrected",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000065,
+        "focus": "s15-m1",
+        "push": false,
+        "states": {
+          "s15-m0": "active",
+          "s15-m1": "correcting",
+          "s15-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000008,
+        "focus": "s15-m2",
+        "push": false,
+        "states": {
+          "s15-m0": "active",
+          "s15-m1": "resolved",
+          "s15-m2": "correcting"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000584,
+        "focus": "s15-m1",
+        "push": false,
+        "states": {
+          "s15-m0": "active",
+          "s15-m1": "active",
+          "s15-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000949,
+        "focus": "s15-m0",
+        "push": false,
+        "states": {
+          "s15-m0": "active",
+          "s15-m1": "active",
+          "s15-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s16",
+    "persona": "Heidi is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s16-m0",
+        "source_qid": 5001008,
+        "concept": "Round-trip cost and return legs",
+        "description": "Treats a trip as one-way, planning only the outbound leg and omitting the return back to the starting point, even when the problem clearly involves going somewhere and coming back.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000899,
+            "wrong_answer": 60,
+            "how": "Counts only the animals seen on the way to school (20 + 40) and ignores the sightings on the trip back, which are the second leg of the journey."
+          },
+          {
+            "qid": 5000146,
+            "wrong_answer": 4,
+            "how": "Counts only Paul's outbound walk of 4 hours and ignores the return journey of 6 hours made by all seven alligators."
+          },
+          {
+            "qid": 5000986,
+            "wrong_answer": 14,
+            "how": "Adds only the forward steps (10 + 4) and ignores the backward steps that bring Frank back, which the student treats as not part of the path."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001008,
+        "focus": "s16-m0",
+        "push": true,
+        "states": {
+          "s16-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000899,
+        "focus": "s16-m0",
+        "push": true,
+        "states": {
+          "s16-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000146,
+        "focus": "s16-m0",
+        "push": true,
+        "states": {
+          "s16-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000986,
+        "focus": "s16-m0",
+        "push": false,
+        "states": {
+          "s16-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s17",
+    "persona": "Michael is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s17-m0",
+        "source_qid": 5001060,
+        "concept": "Counting periods in a range",
+        "description": "Miscounts how many consecutive units a stated span covers (days, months, years, floors) and then multiplies a repeated amount by that inflated count, often by treating a block's endpoints as an extra unit beyond the true length of the block.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000799,
+            "wrong_answer": 86,
+            "how": "Counts Monday through Saturday as seven days, so the weekly cost becomes 7 \u00d7 $0.50 + $2.00 = $5.50 and the yearly total $286, giving $286 \u2212 $200 = $86 instead of $60."
+          },
+          {
+            "qid": 5001112,
+            "wrong_answer": 91.67,
+            "how": "Counts the years from age 13 through 18 inclusively as six years, dividing the 550-pound gain by 6 instead of the true 5 years, which gives about 91.67 instead of 110."
+          }
+        ]
+      },
+      {
+        "id": "s17-m1",
+        "source_qid": 5000927,
+        "concept": "Bundle pricing with unit rates",
+        "description": "Treats the number of bundles as if it were the number of items in each bundle when converting between bundle and unit amounts, then multiplies by the bundle count again, so the same count gets applied twice.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001060,
+        "focus": "s17-m0",
+        "push": true,
+        "states": {
+          "s17-m0": "correcting",
+          "s17-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000799,
+        "focus": "s17-m0",
+        "push": true,
+        "states": {
+          "s17-m0": "resolved",
+          "s17-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000927,
+        "focus": "s17-m1",
+        "push": true,
+        "states": {
+          "s17-m0": "resolved",
+          "s17-m1": "correcting"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001112,
+        "focus": "s17-m0",
+        "push": false,
+        "states": {
+          "s17-m0": "active",
+          "s17-m1": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s18",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s18-m0",
+        "source_qid": 5000335,
+        "concept": "Partitioning a total into categories",
+        "description": "Treats each category of a split total (a time period, a group, or a charge tier) as applying to the entire total instead of its own portion, so the whole amount is counted once per category rather than divided among the categories.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s18-m1",
+        "source_qid": 5000462,
+        "concept": "Adding back removed quantities",
+        "description": "Treats amounts that were already removed, given away, sold, or spent as if they still belong to the final total, so the answer is built by adding those amounts back instead of subtracting them from the running amount. The student usually computes the removed part correctly but then forgets to subtract it when asked for what remains.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000752,
+            "wrong_answer": 420,
+            "how": "The student sets aside 28 quarters, leaving 42, but then adds the 28 back to the 350 dimes, getting 420 instead of 392."
+          }
+        ]
+      },
+      {
+        "id": "s18-m2",
+        "source_qid": 5000420,
+        "concept": "Complementary fractions of a whole",
+        "description": "Treats the leftover share of a whole as the share that was used or described, so when a problem gives both a used portion and a remaining portion, it picks the complementary fraction for the quantity it asks about.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000420,
+        "focus": "s18-m2",
+        "push": true,
+        "states": {
+          "s18-m0": "active",
+          "s18-m1": "active",
+          "s18-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000462,
+        "focus": "s18-m1",
+        "push": true,
+        "states": {
+          "s18-m0": "active",
+          "s18-m1": "active",
+          "s18-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000335,
+        "focus": "s18-m0",
+        "push": true,
+        "states": {
+          "s18-m0": "correcting",
+          "s18-m1": "active",
+          "s18-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000752,
+        "focus": "s18-m1",
+        "push": false,
+        "states": {
+          "s18-m0": "resolved",
+          "s18-m1": "active",
+          "s18-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s19",
+    "persona": "Hunter is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s19-m0",
+        "source_qid": 5000906,
+        "concept": "Omitting intermediate results from totals",
+        "description": "Treats a quantity stated directly in the problem as the complete total, computing an intermediate part correctly but then leaving it out of the final addition or subtraction. The answer therefore ignores a part the student had already worked out.",
+        "type": "corrected",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000013,
+            "wrong_answer": 38,
+            "how": "Subtracts only the first person's 27 kg from the stated 103 kg and ignores the second person's derived 20 kg, giving 76 kg split between two people, or 38 each."
+          }
+        ]
+      },
+      {
+        "id": "s19-m1",
+        "source_qid": 5000811,
+        "concept": "Double counting shared or transferred amounts",
+        "description": "Counts an amount that is already contained in a total, or that has only been moved from one party or set aside to another, as an extra quantity and adds it again on top of the total, so the same money is counted twice.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s19-m2",
+        "source_qid": 5000775,
+        "concept": "Signs of gains and losses",
+        "description": "Treats quantities that go out (spent, paid, given away, eaten, removed) as increases to a running total, and quantities that come in (earned, sold, deposited, received) as decreases, so each change is applied with the reversed sign.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000775,
+        "focus": "s19-m2",
+        "push": true,
+        "states": {
+          "s19-m0": "active",
+          "s19-m1": "active",
+          "s19-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000811,
+        "focus": "s19-m1",
+        "push": true,
+        "states": {
+          "s19-m0": "active",
+          "s19-m1": "active",
+          "s19-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000906,
+        "focus": "s19-m0",
+        "push": true,
+        "states": {
+          "s19-m0": "correcting",
+          "s19-m1": "active",
+          "s19-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000013,
+        "focus": "s19-m0",
+        "push": false,
+        "states": {
+          "s19-m0": "resolved",
+          "s19-m1": "active",
+          "s19-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s20",
+    "persona": "Emily is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s20-m0",
+        "source_qid": 5000923,
+        "concept": "Summing quantities after unit conversion",
+        "description": "Treats the result of a conversion or derived calculation as the complete total, dropping a quantity already held in that same unit that should be added to it.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s20-m1",
+        "source_qid": 5000931,
+        "concept": "Shared vs. individual cost splitting",
+        "description": "Treats a share, split, or fraction that applies to only one part of a total as applying to the whole total, so every expense is divided or scaled even when only some of them are shared or affected. The student does not check which items the rule actually covers before operating on the full sum.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000422,
+            "wrong_answer": 170,
+            "how": "Applies the 3/4 birthing fraction, which is meant only for the 24 females, to all 40 dogs, giving 30 mothers and 300 puppies, then subtracts the 130 donated to get 170."
+          },
+          {
+            "qid": 5000858,
+            "wrong_answer": 20,
+            "how": "Applies the 20% bringing-a-vest rate to all 50 people, including the 10 instructors, giving 10 vests brought instead of 8, so 30 vests are covered and 20 more are needed."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000931,
+        "focus": "s20-m1",
+        "push": false,
+        "states": {
+          "s20-m0": "active",
+          "s20-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000422,
+        "focus": "s20-m1",
+        "push": false,
+        "states": {
+          "s20-m0": "active",
+          "s20-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000923,
+        "focus": "s20-m0",
+        "push": false,
+        "states": {
+          "s20-m0": "active",
+          "s20-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000858,
+        "focus": "s20-m1",
+        "push": false,
+        "states": {
+          "s20-m0": "active",
+          "s20-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s21",
+    "persona": "Jian is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s21-m0",
+        "source_qid": 5000637,
+        "concept": "Double-counting cumulative totals",
+        "description": "Treats the full running total at a later stage as a fresh batch and adds it onto the earlier total, instead of adding only the amount that changed at that stage, so quantities already counted get counted again.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000260,
+            "wrong_answer": 540,
+            "how": "Adds the 390 gallons in the pool at the end (which already include the first 150) to the 150 from the first 3 hours, double-counting the first-stage water."
+          },
+          {
+            "qid": 5000302,
+            "wrong_answer": 2400,
+            "how": "Sums the running harvest totals at 2, 4, and 6 months (400 + 800 + 1200) instead of adding only each 2-month period's yield to get 1200."
+          },
+          {
+            "qid": 5000991,
+            "wrong_answer": 80,
+            "how": "Treats each day's cumulative count as a new daily amount (10, 25, 45) and sums them, rather than adding the 5-push-up increase to get 10 + 15 + 20 = 45."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000637,
+        "focus": "s21-m0",
+        "push": true,
+        "states": {
+          "s21-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000260,
+        "focus": "s21-m0",
+        "push": true,
+        "states": {
+          "s21-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000302,
+        "focus": "s21-m0",
+        "push": true,
+        "states": {
+          "s21-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000991,
+        "focus": "s21-m0",
+        "push": false,
+        "states": {
+          "s21-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s22",
+    "persona": "Jordy is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s22-m0",
+        "source_qid": 5000316,
+        "concept": "Remainder as a sum of parts",
+        "description": "Treats the \"other\" or \"remaining\" portion of a total as equal to just one of the stated amounts, instead of the sum of all the pieces that make up that portion.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s22-m1",
+        "source_qid": 5000853,
+        "concept": "Average across groups",
+        "description": "Treats an average over several groups as needing each group's total divided by the number of groups before averaging those results again, so the group count is divided out twice. The student adds a redundant averaging step after a result that is already the average.",
+        "type": "reappear",
+        "focus_sessions": [
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000230,
+            "wrong_answer": 18,
+            "how": "Computes each book's minutes per day (120, 240, and 180 minutes, each divided by 10 days, giving 12, 24, and 18) and then averages those three values by dividing by 3, instead of dividing the 540 total minutes by 10 days to get 54."
+          },
+          {
+            "qid": 5000228,
+            "wrong_answer": 650,
+            "how": "Divides each half-year's weekly mileage by the two halves (20 and 30 become 10 and 15), then averages those by dividing by 2 again to get 12.5 miles per week, so the yearly total becomes 650 instead of 1300."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000316,
+        "focus": "s22-m0",
+        "push": true,
+        "states": {
+          "s22-m0": "correcting",
+          "s22-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000853,
+        "focus": "s22-m1",
+        "push": true,
+        "states": {
+          "s22-m0": "resolved",
+          "s22-m1": "correcting"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000230,
+        "focus": "s22-m1",
+        "push": true,
+        "states": {
+          "s22-m0": "resolved",
+          "s22-m1": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000228,
+        "focus": "s22-m1",
+        "push": false,
+        "states": {
+          "s22-m0": "resolved",
+          "s22-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s23",
+    "persona": "Seth is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s23-m0",
+        "source_qid": 5000324,
+        "concept": "Omitting items from totals",
+        "description": "Skips one of several listed items, often a briefly mentioned object or category, when adding or subtracting them to get a total, so the final answer is computed over an incomplete list.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000958,
+            "wrong_answer": 21.5,
+            "how": "Drops the cappuccino from the list of drinks, so the total is 25.00 minus 3.50 = 21.50 instead of 25.00."
+          }
+        ]
+      },
+      {
+        "id": "s23-m1",
+        "source_qid": 5000507,
+        "concept": "Remainder after sharing equally",
+        "description": "Treats the amount a person keeps after handing items to others as the total minus only their own share or only part of what they gave, so the portions handed to other people still count as the giver's.",
+        "type": "persist",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000660,
+            "wrong_answer": 8,
+            "how": "After giving 3 chocolate bars to the mother, the father is treated as still holding them, so he subtracts only the 2 he ate from his 10 and gets 8 instead of 5."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000324,
+        "focus": "s23-m0",
+        "push": false,
+        "states": {
+          "s23-m0": "active",
+          "s23-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000958,
+        "focus": "s23-m0",
+        "push": false,
+        "states": {
+          "s23-m0": "active",
+          "s23-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000507,
+        "focus": "s23-m1",
+        "push": false,
+        "states": {
+          "s23-m0": "active",
+          "s23-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000660,
+        "focus": "s23-m1",
+        "push": false,
+        "states": {
+          "s23-m0": "active",
+          "s23-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s24",
+    "persona": "Riya is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s24-m0",
+        "source_qid": 5000902,
+        "concept": "Adding alternatives instead of comparing",
+        "description": "Treats two alternative options that are meant to be compared (pick the better one, or find how much better one is) as if both happen, so it adds their totals together rather than choosing or subtracting.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000131,
+            "wrong_answer": 320,
+            "how": "The student adds the cost of one normal visit ($200) to the cost of the discount clinic's two visits ($120) rather than comparing them, getting 320 instead of the savings of 80."
+          },
+          {
+            "qid": 5000454,
+            "wrong_answer": 840,
+            "how": "The student adds Apple's 480-minute time to Mac's 360-minute time instead of finding the difference (120 minutes) that answers 'how much faster'."
+          },
+          {
+            "qid": 5000927,
+            "wrong_answer": 100,
+            "how": "Adds the total cost of the two pack options ($40 + $60) instead of comparing them and reporting the difference ($20) as the savings."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000902,
+        "focus": "s24-m0",
+        "push": true,
+        "states": {
+          "s24-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000131,
+        "focus": "s24-m0",
+        "push": true,
+        "states": {
+          "s24-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000454,
+        "focus": "s24-m0",
+        "push": true,
+        "states": {
+          "s24-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000927,
+        "focus": "s24-m0",
+        "push": false,
+        "states": {
+          "s24-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s25",
+    "persona": "Hunter is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s25-m0",
+        "source_qid": 5000807,
+        "concept": "Part-minus-part for remainders",
+        "description": "Treats the amount left after removing a portion as its own separate group, then subtracts the removed portion from that leftover group again, instead of subtracting the removed portion from the total.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000749,
+            "wrong_answer": 27,
+            "how": "Keeps the 9 unsold postcards, subtracts the 9 sold from that count to get 0, then adds the 27 new ones, giving 27 instead of 36."
+          },
+          {
+            "qid": 5000988,
+            "wrong_answer": 12,
+            "how": "Finds the 18 students not in the B-or-C group (3/4 of the 24 remaining) and subtracts the 6 B-or-C students from that group, giving 12 failures instead of 18."
+          },
+          {
+            "qid": 5000463,
+            "wrong_answer": 5,
+            "how": "Takes the 10 flies left after one escaped, subtracts the escaped fly again to get 9, and so needs 5 more instead of 4."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000807,
+        "focus": "s25-m0",
+        "push": true,
+        "states": {
+          "s25-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000749,
+        "focus": "s25-m0",
+        "push": true,
+        "states": {
+          "s25-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000988,
+        "focus": "s25-m0",
+        "push": true,
+        "states": {
+          "s25-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000463,
+        "focus": "s25-m0",
+        "push": false,
+        "states": {
+          "s25-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s26",
+    "persona": "Brenda is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s26-m0",
+        "source_qid": 5000275,
+        "concept": "Identifying the referent quantity",
+        "description": "Treats the most recently computed intermediate result as the base for a later \"fraction of that number\" or \"twice as many as ...\" phrase, instead of tracing back to the quantity the phrase actually names.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000846,
+            "wrong_answer": 5,
+            "how": "The student uses the 7 people left after the second stop's drop-off as the base for 'twice as many people from the 1st stop', so 14 board instead of 20, and the final count becomes 5 instead of 11."
+          },
+          {
+            "qid": 5000106,
+            "wrong_answer": 3500,
+            "how": "The student takes Catherine's 950 (the most recent amount computed) as the base for Carmela's 'twice Cecil's money plus 50', giving 1950 instead of 1250, so the total is 3500 instead of 2800."
+          },
+          {
+            "qid": 5000751,
+            "wrong_answer": 83.33,
+            "how": "The student takes 1/6 of the 200 seeds left after the water loss instead of 1/6 of the starting 300, so 33.3 are eaten and about 83.3 survive instead of 75."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000275,
+        "focus": "s26-m0",
+        "push": true,
+        "states": {
+          "s26-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000846,
+        "focus": "s26-m0",
+        "push": true,
+        "states": {
+          "s26-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000106,
+        "focus": "s26-m0",
+        "push": true,
+        "states": {
+          "s26-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000751,
+        "focus": "s26-m0",
+        "push": false,
+        "states": {
+          "s26-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s27",
+    "persona": "Cody is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s27-m0",
+        "source_qid": 5000901,
+        "concept": "Multiplicative comparison direction",
+        "description": "Treats a \"k times as much as\" statement as a multiplier to apply to whichever value is mentioned, without working out which quantity is the multiple and which is the base, so a known total or larger quantity gets multiplied by k when it should be divided by k.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000752,
+            "wrong_answer": 1400,
+            "how": "Multiplies the 350 dimes by 5 to get 1750 quarters instead of dividing by 5 to get 70, which inflates the remaining quarters to 1050 and the combined total to 1400."
+          },
+          {
+            "qid": 5000047,
+            "wrong_answer": -753,
+            "how": "Multiplies Mabel's known 85 marbles by 5 to get 425 for Katrina instead of dividing to get 17, so Amanda comes out to 838 and the difference is negative."
+          },
+          {
+            "qid": 5000512,
+            "wrong_answer": 0,
+            "how": "Doubles Jane's known age of 34 to get Dara's age in six years as 68 instead of halving it to 17, so Dara appears already past 25 and no waiting time is needed."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000901,
+        "focus": "s27-m0",
+        "push": false,
+        "states": {
+          "s27-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000752,
+        "focus": "s27-m0",
+        "push": false,
+        "states": {
+          "s27-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000047,
+        "focus": "s27-m0",
+        "push": false,
+        "states": {
+          "s27-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000512,
+        "focus": "s27-m0",
+        "push": false,
+        "states": {
+          "s27-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s28",
+    "persona": "Hunter is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s28-m0",
+        "source_qid": 5000807,
+        "concept": "Double-subtracting removed amounts",
+        "description": "Treats the value of the portion left after a removal as still needing the removed amount subtracted, so the removal is deducted twice. The student computes the remaining group's total directly, then subtracts the part that was already taken out.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s28-m1",
+        "source_qid": 5000915,
+        "concept": "Counting repeated occurrences per period",
+        "description": "Treats an event that happens several times within one time period (each day, each night, each week) as happening only once in that period, so the total counts a single occurrence instead of multiplying by how many times it happens.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000115,
+            "wrong_answer": 170,
+            "how": "Counts the 20-visitor average once for the five remaining days instead of five times: 50 + 100 + 20 = 170."
+          },
+          {
+            "qid": 5001076,
+            "wrong_answer": 4,
+            "how": "Counts the doubled daily amount of 1 lb once for the week instead of seven times, giving 1 + 3 = 4."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000915,
+        "focus": "s28-m1",
+        "push": false,
+        "states": {
+          "s28-m0": "active",
+          "s28-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000115,
+        "focus": "s28-m1",
+        "push": false,
+        "states": {
+          "s28-m0": "active",
+          "s28-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5001076,
+        "focus": "s28-m1",
+        "push": false,
+        "states": {
+          "s28-m0": "active",
+          "s28-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000807,
+        "focus": "s28-m0",
+        "push": false,
+        "states": {
+          "s28-m0": "correcting",
+          "s28-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s29",
+    "persona": "DeAndre is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s29-m0",
+        "source_qid": 5000260,
+        "concept": "Simultaneous rates add together",
+        "description": "Treats a newly added input or activity as the only one operating during the period it starts, dropping an ongoing rate or duration that should keep running alongside it, so the total counts only the new contribution on top of the earlier total.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000237,
+            "wrong_answer": 22,
+            "how": "On the three video-game days the student counts only the 2 hours of games and drops the 4 hours of TV, giving 4 days x 4 hours TV + 3 days x 2 hours games = 22 instead of 28 + 6 = 34."
+          }
+        ]
+      },
+      {
+        "id": "s29-m1",
+        "source_qid": 5001011,
+        "concept": "Order of subtraction operands",
+        "description": "Reverses the operands of a subtraction, computing the smaller quantity minus the larger whenever the wording suggests taking one amount from another (such as \"less than,\" \"left over,\" or \"how many more\"). When the reversed result comes out negative, the student reports zero instead of recognizing that the order was wrong.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s29-m2",
+        "source_qid": 5000758,
+        "concept": "Referent in multiplicative comparisons",
+        "description": "Uses the most recently computed quantity as the base for a comparison phrase such as \"N times as many\" or \"M more than,\" instead of the quantity the wording points back to. The student also tends to subtract earlier amounts from a running total that already excludes them.",
+        "type": "persist",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000260,
+        "focus": "s29-m0",
+        "push": false,
+        "states": {
+          "s29-m0": "active",
+          "s29-m1": "active",
+          "s29-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000237,
+        "focus": "s29-m0",
+        "push": false,
+        "states": {
+          "s29-m0": "active",
+          "s29-m1": "active",
+          "s29-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5001011,
+        "focus": "s29-m1",
+        "push": false,
+        "states": {
+          "s29-m0": "active",
+          "s29-m1": "correcting",
+          "s29-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000758,
+        "focus": "s29-m2",
+        "push": false,
+        "states": {
+          "s29-m0": "active",
+          "s29-m1": "resolved",
+          "s29-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s30",
+    "persona": "Seth is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s30-m0",
+        "source_qid": 5000186,
+        "concept": "Omitting a group from a total",
+        "description": "Leaves out one whole category of items when adding up a combined total, especially one the problem does not change, so the final sum counts only some of the groups. Treats the answer as the sum of the groups the story highlights and forgets that the remaining groups still belong in the total.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000824,
+            "wrong_answer": 27,
+            "how": "The correct total is 6 + 18 + 9 = 33. Dropping the 6 trolls by the path, the group that is never changed, gives 18 + 9 = 27."
+          }
+        ]
+      },
+      {
+        "id": "s30-m1",
+        "source_qid": 5000422,
+        "concept": "Including starting quantity in answer",
+        "description": "Treats the final answer as including the original group whenever the question asks only for what was newly added, produced, or still needed, so the starting amount gets folded into the result. The student reports a total that already contains the pre-existing quantity instead of only the change.",
+        "type": "reappear",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001122,
+            "wrong_answer": 100,
+            "how": "Reports the full yacht total (the 80 animals already aboard plus the 20 needed) as the number of sheep, instead of only the 20 sheep added."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000186,
+        "focus": "s30-m0",
+        "push": true,
+        "states": {
+          "s30-m0": "active",
+          "s30-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000824,
+        "focus": "s30-m0",
+        "push": true,
+        "states": {
+          "s30-m0": "active",
+          "s30-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000422,
+        "focus": "s30-m1",
+        "push": true,
+        "states": {
+          "s30-m0": "active",
+          "s30-m1": "correcting"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001122,
+        "focus": "s30-m1",
+        "push": false,
+        "states": {
+          "s30-m0": "active",
+          "s30-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s31",
+    "persona": "Jian is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s31-m0",
+        "source_qid": 5000422,
+        "concept": "Including original quantity in total",
+        "description": "Adds the starting amount already on hand to a newly computed quantity, even when the question asks only for the new, remaining, or needed part, so the original group gets counted in the final answer.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000760,
+            "wrong_answer": 60,
+            "how": "Adds the 48 oz already in the glasses to the 12 oz still needed to fill them, instead of reporting only the 12 oz asked for."
+          }
+        ]
+      },
+      {
+        "id": "s31-m1",
+        "source_qid": 5000842,
+        "concept": "Reference point for increments",
+        "description": "Treats a \"per unit beyond a reference\" or \"X more than Y\" rule as measured from the starting or most salient quantity, rather than from the specific reference value the problem names. The increase or percentage is therefore applied to the wrong base.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s31-m2",
+        "source_qid": 5000595,
+        "concept": "Nested container unit conversion",
+        "description": "Treats the quotient from dividing a total by one container's or group's capacity as the final answer, skipping the remaining step that converts that count into the quantity the question asks for. The student sees the division result as complete because it looks like a finished count, not as an intermediate number of groups.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000422,
+        "focus": "s31-m0",
+        "push": true,
+        "states": {
+          "s31-m0": "correcting",
+          "s31-m1": "active",
+          "s31-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000842,
+        "focus": "s31-m1",
+        "push": true,
+        "states": {
+          "s31-m0": "resolved",
+          "s31-m1": "active",
+          "s31-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000595,
+        "focus": "s31-m2",
+        "push": true,
+        "states": {
+          "s31-m0": "resolved",
+          "s31-m1": "active",
+          "s31-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000760,
+        "focus": "s31-m0",
+        "push": false,
+        "states": {
+          "s31-m0": "active",
+          "s31-m1": "active",
+          "s31-m2": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s32",
+    "persona": "Cody is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s32-m0",
+        "source_qid": 5000901,
+        "concept": "Group-to-unit ratio comparisons",
+        "description": "Treats a multiplier stated for a group of items (for example, a group costs k times as much as one item, or each of several units yields k times as much) as if it applied directly to a single known unit value, multiplying that unit value by k and dropping the group count.",
+        "type": "persist",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000955,
+            "wrong_answer": 180,
+            "how": "Doubles only the first school's 50 students instead of the combined total of the first two schools that the relation refers to, giving 50 + 30 + 100 = 180 instead of 240."
+          }
+        ]
+      },
+      {
+        "id": "s32-m1",
+        "source_qid": 5000152,
+        "concept": "Unit price vs. group total",
+        "description": "Treats a total or bundle price as the price of a single item, skipping the division by group size that is needed to find the per-item cost. The student then applies the group price to each unit directly, so every later cost, comparison, or profit calculation inherits the error.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s32-m2",
+        "source_qid": 5000072,
+        "concept": "Double counting in totals",
+        "description": "Treats a group's combined subtotal as separate from the individual amounts that make it up, then adds both, so some items are counted twice in the final total.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000072,
+        "focus": "s32-m2",
+        "push": true,
+        "states": {
+          "s32-m0": "active",
+          "s32-m1": "active",
+          "s32-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000152,
+        "focus": "s32-m1",
+        "push": true,
+        "states": {
+          "s32-m0": "active",
+          "s32-m1": "active",
+          "s32-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000901,
+        "focus": "s32-m0",
+        "push": true,
+        "states": {
+          "s32-m0": "active",
+          "s32-m1": "active",
+          "s32-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000955,
+        "focus": "s32-m0",
+        "push": false,
+        "states": {
+          "s32-m0": "active",
+          "s32-m1": "active",
+          "s32-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s33",
+    "persona": "Jia is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s33-m0",
+        "source_qid": 5001009,
+        "concept": "Part-whole total reasoning",
+        "description": "Treats a total given in the problem as a separate quantity to add to or subtract from, rather than as the whole that all the parts must sum to, so when finding a missing part it removes only some of the known parts from the total.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000275,
+            "wrong_answer": 75,
+            "how": "The student subtracts only the cars with valid tickets from 300 and ignores the permit cars, which are also part of the total."
+          },
+          {
+            "qid": 5000630,
+            "wrong_answer": 195,
+            "how": "The student subtracts only the first video from the 510-second total, then splits the remainder between the last two videos and ignores the second video."
+          },
+          {
+            "qid": 5000825,
+            "wrong_answer": 30,
+            "how": "The student subtracts only the small posters from 50 and forgets to also remove the medium posters before finding the large ones."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001009,
+        "focus": "s33-m0",
+        "push": false,
+        "states": {
+          "s33-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000275,
+        "focus": "s33-m0",
+        "push": false,
+        "states": {
+          "s33-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000630,
+        "focus": "s33-m0",
+        "push": false,
+        "states": {
+          "s33-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000825,
+        "focus": "s33-m0",
+        "push": false,
+        "states": {
+          "s33-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s34",
+    "persona": "Jordy is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s34-m0",
+        "source_qid": 5000868,
+        "concept": "Quantity multiplier dropped in totals",
+        "description": "Writes out a quantity-times-unit-price product correctly, but when adding that line into a running total, carries only the single unit price and silently drops the multiplier.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000265,
+            "wrong_answer": 24,
+            "how": "Counts the three $6 lotion bottles as one $6 item, so the total is 10+10+6=26 and the student says 50-26=24 more is needed instead of 12."
+          },
+          {
+            "qid": 5000739,
+            "wrong_answer": 600,
+            "how": "Uses 280 kilos once for the six sections instead of 6\u00d7280=1680, so the target becomes 280+320=600."
+          },
+          {
+            "qid": 5000551,
+            "wrong_answer": 16,
+            "how": "Treats each 'pair' of dumbbells as one weight, adding 3+5+8=16 instead of 2\u00d7(3+5+8)=32."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000868,
+        "focus": "s34-m0",
+        "push": true,
+        "states": {
+          "s34-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000265,
+        "focus": "s34-m0",
+        "push": true,
+        "states": {
+          "s34-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000739,
+        "focus": "s34-m0",
+        "push": true,
+        "states": {
+          "s34-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000551,
+        "focus": "s34-m0",
+        "push": false,
+        "states": {
+          "s34-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s35",
+    "persona": "Lakisha is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s35-m0",
+        "source_qid": 5000134,
+        "concept": "Double counting exception cases",
+        "description": "Treats a default rule as applying to every unit, then adds the exception's value on top instead of substituting it for the units it affects, so those units get counted twice.",
+        "type": "persist",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s35-m1",
+        "source_qid": 5000852,
+        "concept": "Time-unit conversion in rates",
+        "description": "Treats a duration stated in one time unit (minutes, seconds, or hours) as if it were already in the unit of the rate or the requested answer, skipping the conversion so that a partial unit is charged or counted as a whole one.",
+        "type": "corrected",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s35-m2",
+        "source_qid": 5000005,
+        "concept": "Double-counting included components",
+        "description": "Adds a part to a total, count, or group that already contains that part, so the same quantity is counted twice. The student does not check whether an item mentioned separately is already inside a group or total that has been counted.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000492,
+            "wrong_answer": 78,
+            "how": "Mrs. Lopez is already included as 'herself' in the ticket list, but the student also adds her as a separate $11 adult ticket, giving 67 + 11 = 78."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000005,
+        "focus": "s35-m2",
+        "push": false,
+        "states": {
+          "s35-m0": "active",
+          "s35-m1": "active",
+          "s35-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000852,
+        "focus": "s35-m1",
+        "push": false,
+        "states": {
+          "s35-m0": "active",
+          "s35-m1": "correcting",
+          "s35-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000492,
+        "focus": "s35-m2",
+        "push": false,
+        "states": {
+          "s35-m0": "active",
+          "s35-m1": "resolved",
+          "s35-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000134,
+        "focus": "s35-m0",
+        "push": false,
+        "states": {
+          "s35-m0": "active",
+          "s35-m1": "resolved",
+          "s35-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s36",
+    "persona": "Jian is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s36-m0",
+        "source_qid": 5000281,
+        "concept": "Reversed \"fewer/less\" comparison direction",
+        "description": "Treats a smaller count of errors (or less time per item) as producing a smaller result, reversing the inverse relationship in which fewer errors should mean a higher score. Applies \"fewer than\" and \"less than\" phrases by moving the base quantity in the same direction as the stated difference, so the comparison points the wrong way.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1
+        ],
+        "timeline": [
+          "correcting",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000409,
+            "wrong_answer": 62,
+            "how": "Reads 'three fewer than twice as many cows' as three more, so cows become 23 instead of 17, and the goat and total counts inflate to 62."
+          }
+        ]
+      },
+      {
+        "id": "s36-m1",
+        "source_qid": 5000447,
+        "concept": "Comparing remaining quantities after change",
+        "description": "Treats the amount that was taken away or changed as if it were the quantity left over, subtracting it from another quantity or reporting it as the answer when asked how many more or how many remain, instead of using each group's updated amount.",
+        "type": "persist",
+        "focus_sessions": [
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000806,
+            "wrong_answer": 120,
+            "how": "Reports the goals scored by the 8 players who averaged one goal per game (8 x 15 = 120) instead of the goals left for the other players (150 - 120 = 30)."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000281,
+        "focus": "s36-m0",
+        "push": false,
+        "states": {
+          "s36-m0": "correcting",
+          "s36-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000409,
+        "focus": "s36-m0",
+        "push": false,
+        "states": {
+          "s36-m0": "active",
+          "s36-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000447,
+        "focus": "s36-m1",
+        "push": false,
+        "states": {
+          "s36-m0": "active",
+          "s36-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000806,
+        "focus": "s36-m1",
+        "push": false,
+        "states": {
+          "s36-m0": "active",
+          "s36-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s37",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s37-m0",
+        "source_qid": 5000496,
+        "concept": "Rate multiplied by wrong quantity",
+        "description": "Treats a per-time-unit rate as if it were charged once per occurrence, multiplying the rate by the number of occurrences (days, trips, sessions) instead of the total number of time units, and dropping the duration of each occurrence. The student may apply the correct total-time method to a second item in the same problem, so the error appears inconsistently.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000209,
+            "wrong_answer": 28,
+            "how": "Multiplies the 2 gallons-per-minute rate by the 14 showers and ignores the 10 minutes per shower, giving 28 gallons instead of 280."
+          },
+          {
+            "qid": 5000885,
+            "wrong_answer": 4,
+            "how": "Multiplies the one-sandwich-per-5-minutes rate by the 8 hours in the day instead of the 96 five-minute intervals, giving 8 sandwiches and 4 peppers instead of 48."
+          },
+          {
+            "qid": 5000554,
+            "wrong_answer": 1.5,
+            "how": "Multiplies the 50-cent daily fee by the 3 borrowed books instead of the 82 total days borrowed, giving $1.50 instead of $41."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000496,
+        "focus": "s37-m0",
+        "push": true,
+        "states": {
+          "s37-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000209,
+        "focus": "s37-m0",
+        "push": true,
+        "states": {
+          "s37-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000885,
+        "focus": "s37-m0",
+        "push": true,
+        "states": {
+          "s37-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000554,
+        "focus": "s37-m0",
+        "push": false,
+        "states": {
+          "s37-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s38",
+    "persona": "Jian is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s38-m0",
+        "source_qid": 5000937,
+        "concept": "Matching quantities to category rates",
+        "description": "Treats the rate or value from one category or option as applying to a different group, often the most salient or most recently mentioned one, instead of matching each group to the rate for its own condition. The student multiplies a count by a neighboring category's rate and then carries that error forward through the rest of the calculation.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000881,
+            "wrong_answer": 70,
+            "how": "The red folder's 3 stickers per sheet is applied to the green folder too, giving 10 \u00d7 (3 + 3 + 1) = 70 instead of 10 \u00d7 (3 + 2 + 1) = 60."
+          },
+          {
+            "qid": 5000127,
+            "wrong_answer": 43,
+            "how": "The 4-leg rate is applied to the three 3-legged tables, giving 12 legs for them instead of 9, for a total of 43 instead of 40."
+          },
+          {
+            "qid": 5001003,
+            "wrong_answer": 30,
+            "how": "The dime value of $0.10 is applied to the 100 pennies as well, so each bank holds $15 instead of $6, and two banks total $30 instead of $12."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000937,
+        "focus": "s38-m0",
+        "push": false,
+        "states": {
+          "s38-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000881,
+        "focus": "s38-m0",
+        "push": false,
+        "states": {
+          "s38-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000127,
+        "focus": "s38-m0",
+        "push": false,
+        "states": {
+          "s38-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001003,
+        "focus": "s38-m0",
+        "push": false,
+        "states": {
+          "s38-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s39",
+    "persona": "Rishi is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s39-m0",
+        "source_qid": 5000818,
+        "concept": "Double-counting excluded subsets",
+        "description": "Treats a subgroup that is already part of an excluded or removed group as a separate exclusion, subtracting it a second time from the total when computing what remains after several conditions.",
+        "type": "corrected",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s39-m1",
+        "source_qid": 5000539,
+        "concept": "Double-applying a scaling factor",
+        "description": "Treats a total that has already been reduced by a count, fraction, or schedule as still needing that same reduction, so the adjustment is applied a second time to the final result. The student tends to finish a correct calculation and then divide it again by the restricting number.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s39-m2",
+        "source_qid": 5001082,
+        "concept": "Sequential removal direction error",
+        "description": "Treats a later removal of items from a remaining amount (grabbing, selling, depositing, or setting some aside) as an increase, adding the taken amount to what is left instead of subtracting it.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001107,
+            "wrong_answer": 36,
+            "how": "After correctly computing 30 left after the t-shirt, the student adds the deposited 6 to the remainder instead of subtracting it, giving 36 rather than 24."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001082,
+        "focus": "s39-m2",
+        "push": true,
+        "states": {
+          "s39-m0": "active",
+          "s39-m1": "active",
+          "s39-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000818,
+        "focus": "s39-m0",
+        "push": true,
+        "states": {
+          "s39-m0": "correcting",
+          "s39-m1": "active",
+          "s39-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000539,
+        "focus": "s39-m1",
+        "push": true,
+        "states": {
+          "s39-m0": "resolved",
+          "s39-m1": "active",
+          "s39-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001107,
+        "focus": "s39-m2",
+        "push": false,
+        "states": {
+          "s39-m0": "resolved",
+          "s39-m1": "active",
+          "s39-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s40",
+    "persona": "Brenda is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s40-m0",
+        "source_qid": 5000288,
+        "concept": "Assigning derived quantities to categories",
+        "description": "Assigns a quantity computed from one category (such as 'N times as many' or 'N more than') to the base category it was derived from, so the base category's own count drops out and the total ends up missing a group.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000130,
+            "wrong_answer": 21,
+            "how": "Labels the 'one less than three times' absent count as the restroom group and drops the original 2 restroom students, giving 5 + 16 = 21 instead of 23."
+          },
+          {
+            "qid": 5000742,
+            "wrong_answer": 12,
+            "how": "Files the borrowed books (two fewer than bought) under the bought category and drops the original 8, so new books total 6 + 6 = 12 and old books needed come out to 24 - 12 = 12 instead of 4."
+          },
+          {
+            "qid": 5000462,
+            "wrong_answer": 36,
+            "how": "Files the 36 kittens under the bunny count and drops the 18 bunnies still in the hutch, giving 36 instead of 18 + 36 = 54."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000288,
+        "focus": "s40-m0",
+        "push": true,
+        "states": {
+          "s40-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000130,
+        "focus": "s40-m0",
+        "push": true,
+        "states": {
+          "s40-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000742,
+        "focus": "s40-m0",
+        "push": true,
+        "states": {
+          "s40-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000462,
+        "focus": "s40-m0",
+        "push": false,
+        "states": {
+          "s40-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s41",
+    "persona": "Mariana is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s41-m0",
+        "source_qid": 5000237,
+        "concept": "Double-counting repeated multiplication",
+        "description": "Treats a quantity that has already been totaled over several repeated units as if it were a per-unit amount, then multiplies it by the number of units again, so the repetition factor is applied twice.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000496,
+            "wrong_answer": 900,
+            "how": "Computes the ski boat's 3 hours/day over 2 days as 6 hours ($480), then multiplies that total by the 2 days again to get $960; subtracting the flat $60 sailboat rental gives 900 instead of 420."
+          },
+          {
+            "qid": 5000945,
+            "wrong_answer": 6300,
+            "how": "Totals each car type's cost across all its cars (red $1,620, white $720), then multiplies each total by its car count again (red 1620\u00d73, white 720\u00d72), giving 4860 + 1440 = 6300 instead of 2340."
+          },
+          {
+            "qid": 5000176,
+            "wrong_answer": 34,
+            "how": "Correctly gets 24 tires for the friend (3 \u00d7 8), then multiplies that total by 3 again to get 72; after removing the unicycle (1) and tricycle (3) tires, 68 \u00f7 2 = 34 bikes instead of 10."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000237,
+        "focus": "s41-m0",
+        "push": false,
+        "states": {
+          "s41-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000496,
+        "focus": "s41-m0",
+        "push": false,
+        "states": {
+          "s41-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000945,
+        "focus": "s41-m0",
+        "push": false,
+        "states": {
+          "s41-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000176,
+        "focus": "s41-m0",
+        "push": false,
+        "states": {
+          "s41-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s42",
+    "persona": "Luca is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s42-m0",
+        "source_qid": 5000779,
+        "concept": "Finding a percentage of an amount",
+        "description": "Computes a percent of an amount at the wrong scale, producing a part that is too large for the stated percent, and carries that error into later steps without checking the result against the whole.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000786,
+            "wrong_answer": 96,
+            "how": "Takes 30% of the $60 subtotal as $36 (double the correct $18), so the tip is overstated and the total becomes $96 instead of $78."
+          },
+          {
+            "qid": 5000467,
+            "wrong_answer": 1040,
+            "how": "Takes 20% of 400 trees as 160 instead of 80, so she cuts 160 and plants 800, giving 400 - 160 + 800 = 1040 instead of 720."
+          },
+          {
+            "qid": 5000056,
+            "wrong_answer": 32,
+            "how": "Takes 10% of the $90 pre-tax subtotal as $18 instead of $9, so the taxed total is $108 and the implied gratuity is $140 - $108 = $32 instead of $41."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000779,
+        "focus": "s42-m0",
+        "push": false,
+        "states": {
+          "s42-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000786,
+        "focus": "s42-m0",
+        "push": false,
+        "states": {
+          "s42-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000467,
+        "focus": "s42-m0",
+        "push": false,
+        "states": {
+          "s42-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000056,
+        "focus": "s42-m0",
+        "push": false,
+        "states": {
+          "s42-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s43",
+    "persona": "Jordy is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s43-m0",
+        "source_qid": 5000868,
+        "concept": "Dropping multipliers in multi-item totals",
+        "description": "Treats a line item with a quantity and a unit price as contributing only the unit price when it is added into a running total, so the multiplier is dropped even after the product was computed correctly.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000855,
+            "wrong_answer": 90,
+            "how": "Each planter's 4 creeping jennies at $4 and 4 geraniums at $3.50 are added as $4 and $3.50, giving $22.50 per planter instead of $45, so 4 planters total $90."
+          },
+          {
+            "qid": 5000337,
+            "wrong_answer": 192,
+            "how": "The six members' $150 snack fees, six $30 hardcover books, and six $12 paperbacks are each summed as a single unit price, giving 150 + 30 + 12 = 192."
+          },
+          {
+            "qid": 5000775,
+            "wrong_answer": 95,
+            "how": "Selling 2 players at $10 million each and buying 4 at $15 million each are counted as $10 and $15 once, giving 100 + 10 - 15 = 95."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000868,
+        "focus": "s43-m0",
+        "push": true,
+        "states": {
+          "s43-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000855,
+        "focus": "s43-m0",
+        "push": true,
+        "states": {
+          "s43-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000337,
+        "focus": "s43-m0",
+        "push": true,
+        "states": {
+          "s43-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000775,
+        "focus": "s43-m0",
+        "push": false,
+        "states": {
+          "s43-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s44",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s44-m0",
+        "source_qid": 5000858,
+        "concept": "Percentage base identification",
+        "description": "Treats a percentage or fraction as applying to the overall total of everything in the problem, including quantities outside the group it actually describes, instead of to the specific group the percentage refers to. Also tends to fold in every quantity mentioned, without checking whether it belongs to the group the percentage applies to.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000096,
+            "wrong_answer": 64,
+            "how": "Takes 20% of the total 180 marbles for yellow (36) instead of 20% of the 60 green marbles (12), so the remaining count is 180 - 20 - 60 - 36 = 64."
+          },
+          {
+            "qid": 5000620,
+            "wrong_answer": 136,
+            "how": "Applies the 80% to all 60 houses visited across both days instead of the 40 houses visited on the second day, giving 40 + 48\u00d72 = 136."
+          },
+          {
+            "qid": 5001069,
+            "wrong_answer": 15000,
+            "how": "Treats the boxes as one-quarter of the whole building's storage (total 20,000) rather than one-quarter of the second floor, so available space is 20,000 - 5,000 = 15,000."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000858,
+        "focus": "s44-m0",
+        "push": false,
+        "states": {
+          "s44-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000096,
+        "focus": "s44-m0",
+        "push": false,
+        "states": {
+          "s44-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000620,
+        "focus": "s44-m0",
+        "push": false,
+        "states": {
+          "s44-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001069,
+        "focus": "s44-m0",
+        "push": false,
+        "states": {
+          "s44-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s45",
+    "persona": "Scott is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s45-m0",
+        "source_qid": 5000209,
+        "concept": "Per-event amount vs. event count",
+        "description": "Treats the number attached to each occurrence of an event (how long or how much each one takes) as the number of occurrences, then applies the frequency phrase to that number instead of counting how many occurrences fit in the period.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000569,
+            "wrong_answer": 25,
+            "how": "Reads 'one pencil every 45 seconds' and 'one every 20 seconds' as 45 and 20 pencils, then subtracts them (45 - 20 = 25) instead of converting the six-minute window into 8 and 18 pencils (difference 10)."
+          },
+          {
+            "qid": 5000338,
+            "wrong_answer": 200,
+            "how": "Takes the 20 ml of ink each whiteboard needs per day as the number of whiteboards, so 20 boards x 20 ml = 400 ml x $0.50 = $200 instead of 10 boards x 20 ml = $100."
+          }
+        ]
+      },
+      {
+        "id": "s45-m1",
+        "source_qid": 5000116,
+        "concept": "Part-whole leftover amounts",
+        "description": "Treats a stated leftover amount as the portion that was removed, so it sets the remaining fraction of the whole equal to the whole minus that amount instead of equal to the leftover itself. This makes the student divide the leftover by the spent fraction rather than the remaining fraction when finding the whole.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000209,
+        "focus": "s45-m0",
+        "push": false,
+        "states": {
+          "s45-m0": "correcting",
+          "s45-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000569,
+        "focus": "s45-m0",
+        "push": false,
+        "states": {
+          "s45-m0": "resolved",
+          "s45-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000116,
+        "focus": "s45-m1",
+        "push": false,
+        "states": {
+          "s45-m0": "resolved",
+          "s45-m1": "correcting"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000338,
+        "focus": "s45-m0",
+        "push": false,
+        "states": {
+          "s45-m0": "resolved",
+          "s45-m1": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s46",
+    "persona": "Alejandra is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s46-m0",
+        "source_qid": 5000510,
+        "concept": "Inverted unit-rate conversion",
+        "description": "Treats a given rate or percent as a divisor and builds conversions between quantities and money by flipping the rate's direction, instead of first finding the per-unit amount and multiplying up to the quantity actually needed.",
+        "type": "corrected",
+        "focus_sessions": [
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000191,
+            "wrong_answer": 300,
+            "how": "Divides the total square feet by the shingles-per-square-foot rate (2400 \u00f7 8) instead of multiplying by it, giving 300 shingles."
+          }
+        ]
+      },
+      {
+        "id": "s46-m1",
+        "source_qid": 5000843,
+        "concept": "Combining partial totals",
+        "description": "Computes each part of a multi-part total correctly but leaves one already-computed part (such as an extra fee, a derived group, or a separate batch) out when adding the parts into the final answer, so the reported total comes out short.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000823,
+            "wrong_answer": 105,
+            "how": "Finds boys (45) and girls (60) and teachers (9) but totals only the boys and girls, dropping the teachers, which gives 105 instead of 114."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000843,
+        "focus": "s46-m1",
+        "push": false,
+        "states": {
+          "s46-m0": "active",
+          "s46-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000510,
+        "focus": "s46-m0",
+        "push": false,
+        "states": {
+          "s46-m0": "correcting",
+          "s46-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000191,
+        "focus": "s46-m0",
+        "push": false,
+        "states": {
+          "s46-m0": "resolved",
+          "s46-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000823,
+        "focus": "s46-m1",
+        "push": false,
+        "states": {
+          "s46-m0": "resolved",
+          "s46-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s47",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s47-m0",
+        "source_qid": 5000162,
+        "concept": "Adding instead of subtracting",
+        "description": "Treats an amount that should be taken away (a cost, payment, removal, penalty, or 'less than' reduction) as something to add to the running total, so the operation direction gets flipped. The student then computes a final answer that is too large.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s47-m1",
+        "source_qid": 5000902,
+        "concept": "Comparing alternatives to choose one",
+        "description": "Treats a question about choosing between alternative options as if every option must be combined, adding all the options' totals together instead of comparing them and using only the chosen option's value.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000779,
+            "wrong_answer": 33,
+            "how": "Adds the evening-ticket total and the discounted earlier-showing total together (20 + 13) instead of finding the difference between them to get the savings."
+          }
+        ]
+      },
+      {
+        "id": "s47-m2",
+        "source_qid": 5000556,
+        "concept": "Applying unmet conditional adjustments",
+        "description": "Treats a conditional bonus or penalty as part of the final result even after confirming that its condition is not met, so the check is performed but its outcome never changes the calculation.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000162,
+        "focus": "s47-m0",
+        "push": false,
+        "states": {
+          "s47-m0": "active",
+          "s47-m1": "active",
+          "s47-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000902,
+        "focus": "s47-m1",
+        "push": false,
+        "states": {
+          "s47-m0": "active",
+          "s47-m1": "active",
+          "s47-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000779,
+        "focus": "s47-m1",
+        "push": false,
+        "states": {
+          "s47-m0": "active",
+          "s47-m1": "active",
+          "s47-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000556,
+        "focus": "s47-m2",
+        "push": false,
+        "states": {
+          "s47-m0": "active",
+          "s47-m1": "active",
+          "s47-m2": "correcting"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s48",
+    "persona": "Rishi is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s48-m0",
+        "source_qid": 5000591,
+        "concept": "Chained sequential changes to a quantity",
+        "description": "Treats the first of several sequential changes to a quantity as already built into the starting amount, so it applies only the later changes (or drops the earlier one) when tracking the quantity through a chain of events. The error is in reading the timeline and not carrying every stated change forward or backward.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000874,
+            "wrong_answer": 315,
+            "how": "Treats the 15% increase from October to November as already included in the starting 100, so November stays at 100, December becomes 115, and the total is 315 instead of 345."
+          },
+          {
+            "qid": 5000437,
+            "wrong_answer": 350000,
+            "how": "Ignores the 25% value increase and uses the original $400,000 as the house value, so the allowable improvements are 750,000 - 400,000 = 350,000 instead of 750,000 - 500,000 = 250,000."
+          },
+          {
+            "qid": 5000841,
+            "wrong_answer": 750,
+            "how": "Drops the doubling in the second month and keeps $10 per day, so the months total 300 + 300 + 150 = 750 instead of 300 + 600 + 300 = 1200."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000591,
+        "focus": "s48-m0",
+        "push": true,
+        "states": {
+          "s48-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000874,
+        "focus": "s48-m0",
+        "push": true,
+        "states": {
+          "s48-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000437,
+        "focus": "s48-m0",
+        "push": true,
+        "states": {
+          "s48-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000841,
+        "focus": "s48-m0",
+        "push": false,
+        "states": {
+          "s48-m0": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s49",
+    "persona": "Stephanie is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s49-m0",
+        "source_qid": 5000949,
+        "concept": "Referent misidentification in comparisons",
+        "description": "Treats a comparison phrase as referring to a different quantity than the one it names, substituting another quantity's defined expression or value in its place and carrying that error through the chain of relations. Such a student also tends to replace a given concrete value with a symbolic variable instead of using the value directly, then keeps solving even when the resulting equation is contradictory.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000415,
+            "wrong_answer": 32,
+            "how": "The student takes 'Statistics is 5 times Algebra' as 5 times Calculus (4), giving 4 + 8 + 20 = 32 instead of 52."
+          },
+          {
+            "qid": 5000106,
+            "wrong_answer": 3500,
+            "how": "The student takes 'Carmela has 50 more than twice Cecil's money' as twice Catherine's amount, giving 600 + 950 + 1950 = 3500 instead of 2800."
+          },
+          {
+            "qid": 5000409,
+            "wrong_answer": 43,
+            "how": "The student takes 'six more goats than cows' as six more than the pigs, giving 10 + 17 + 16 = 43 instead of 50."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000949,
+        "focus": "s49-m0",
+        "push": true,
+        "states": {
+          "s49-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000415,
+        "focus": "s49-m0",
+        "push": true,
+        "states": {
+          "s49-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000106,
+        "focus": "s49-m0",
+        "push": true,
+        "states": {
+          "s49-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000409,
+        "focus": "s49-m0",
+        "push": false,
+        "states": {
+          "s49-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s50",
+    "persona": "DeAndre is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s50-m0",
+        "source_qid": 5000969,
+        "concept": "Item count vs total measure",
+        "description": "Treats the number of individual items found as the final answer when the question asks for a total quantity of those items in a different unit (such as money, weight, time, or containers), skipping the last step of multiplying the count by the per-item value or converting to the requested unit.",
+        "type": "corrected",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000958,
+            "wrong_answer": 8,
+            "how": "After finding there are 8 drinks, the student reports 8 as the cost of the order instead of multiplying each drink count by its price to get $25."
+          }
+        ]
+      },
+      {
+        "id": "s50-m1",
+        "source_qid": 5000096,
+        "concept": "Identifying the base of multiplicative relations",
+        "description": "Treats a \"times as many,\" \"twice that,\" or \"percent of\" relation as applying to whatever running or combined subtotal was most recently computed, rather than to the specific quantity the sentence names as its reference.",
+        "type": "persist",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s50-m2",
+        "source_qid": 5000801,
+        "concept": "Undoing additive steps when reversing",
+        "description": "Treats a fixed amount that was removed or added at an earlier step as having no effect when reasoning backward from a final count, so it reverses only the multiplicative or fractional steps and never undoes the additive change.",
+        "type": "corrected",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000969,
+        "focus": "s50-m0",
+        "push": false,
+        "states": {
+          "s50-m0": "correcting",
+          "s50-m1": "active",
+          "s50-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000801,
+        "focus": "s50-m2",
+        "push": false,
+        "states": {
+          "s50-m0": "resolved",
+          "s50-m1": "active",
+          "s50-m2": "correcting"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000958,
+        "focus": "s50-m0",
+        "push": false,
+        "states": {
+          "s50-m0": "resolved",
+          "s50-m1": "active",
+          "s50-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000096,
+        "focus": "s50-m1",
+        "push": false,
+        "states": {
+          "s50-m0": "resolved",
+          "s50-m1": "active",
+          "s50-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s51",
+    "persona": "Brenda is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s51-m0",
+        "source_qid": 5001040,
+        "concept": "Time-segmented rate changes",
+        "description": "Treats a recurring or conditional penalty as applying to the entire duration or whole set from the start, computing one overall count and one overall rate instead of tracking when each change begins and how long each condition lasts.",
+        "type": "corrected",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000843,
+            "wrong_answer": 70,
+            "how": "Applies the far-delivery surcharge to all five pizzas instead of only the two delivered to the 2 km building, giving 5\u00d7$12 + 5\u00d7$2 = $70 instead of $64."
+          }
+        ]
+      },
+      {
+        "id": "s51-m1",
+        "source_qid": 5000639,
+        "concept": "Repeating cycle in patterns",
+        "description": "Treats a repeating cycle as one unbroken progression, carrying the within-cycle rule (such as doubling or a recurring weekly schedule) past each cycle boundary and applying it at every step rather than restarting the cycle or skipping the off-steps it specifies.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s51-m2",
+        "source_qid": 5000153,
+        "concept": "Doubling as an added amount",
+        "description": "Treats a multiplicative phrase such as \"double\" or \"twice as many\" as the amount to add to an existing quantity, then adds the computed multiple onto the original instead of checking that the step produces the new total the wording describes.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000153,
+        "focus": "s51-m2",
+        "push": false,
+        "states": {
+          "s51-m0": "active",
+          "s51-m1": "active",
+          "s51-m2": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5001040,
+        "focus": "s51-m0",
+        "push": false,
+        "states": {
+          "s51-m0": "correcting",
+          "s51-m1": "active",
+          "s51-m2": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000639,
+        "focus": "s51-m1",
+        "push": false,
+        "states": {
+          "s51-m0": "resolved",
+          "s51-m1": "correcting",
+          "s51-m2": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000843,
+        "focus": "s51-m0",
+        "push": false,
+        "states": {
+          "s51-m0": "resolved",
+          "s51-m1": "resolved",
+          "s51-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s52",
+    "persona": "Scott is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s52-m0",
+        "source_qid": 5000453,
+        "concept": "Chained multiplicative sequence terms",
+        "description": "Treats the last step of a chained rule (a repeated percentage, a doubling, or a \"k times as many\" relation) as producing the same quantity as the step before it, so the rate is skipped and the term is copied instead of computed.",
+        "type": "corrected",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s52-m1",
+        "source_qid": 5000974,
+        "concept": "Tracking updated quantities across steps",
+        "description": "Treats the first-stated quantity as the fixed base for later steps, ignoring mid-problem changes (additions, removals, sales, rot or losses) that should update that quantity before it is reused.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001133,
+            "wrong_answer": 4,
+            "how": "The student reuses the original 8 feet of sand instead of the 6 feet left after the storm removed half and the tsunami added 2, so 8 ft at 2 ft/hour gives 4 hours instead of 3."
+          }
+        ]
+      },
+      {
+        "id": "s52-m2",
+        "source_qid": 5000958,
+        "concept": "Double counting adjusted items in totals",
+        "description": "Treats an item whose price or quantity is modified (an add-on, exception, or surcharge) as a separate line item at its adjusted value while keeping the original group subtotal that already includes that item at its base value, so the item is counted twice when the parts are summed.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000453,
+        "focus": "s52-m0",
+        "push": true,
+        "states": {
+          "s52-m0": "correcting",
+          "s52-m1": "active",
+          "s52-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000974,
+        "focus": "s52-m1",
+        "push": true,
+        "states": {
+          "s52-m0": "resolved",
+          "s52-m1": "active",
+          "s52-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5001133,
+        "focus": "s52-m1",
+        "push": true,
+        "states": {
+          "s52-m0": "resolved",
+          "s52-m1": "active",
+          "s52-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000958,
+        "focus": "s52-m2",
+        "push": false,
+        "states": {
+          "s52-m0": "resolved",
+          "s52-m1": "active",
+          "s52-m2": "correcting"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s53",
+    "persona": "Claire is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s53-m0",
+        "source_qid": 5000162,
+        "concept": "Adding instead of subtracting outflows",
+        "description": "Treats an amount that is spent, lost, kept back, or removed as something to add into the running total, so the total is inflated by a quantity that should have been taken away.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001069,
+            "wrong_answer": 65000,
+            "how": "Adds the 5,000 sq ft of used storage to the total floor space instead of subtracting it: 60,000 + 5,000 = 65,000."
+          }
+        ]
+      },
+      {
+        "id": "s53-m1",
+        "source_qid": 5000750,
+        "concept": "Aligning quantities across time points",
+        "description": "Treats a time phrase from one part of a statement as an extra offset to apply to a quantity that already refers to its own time point, so the same shift is applied again (or to the wrong quantity) when comparing quantities stated at different times.",
+        "type": "persist",
+        "focus_sessions": [
+          1
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s53-m2",
+        "source_qid": 5000551,
+        "concept": "Omitting components of a total",
+        "description": "Treats a total as coming from just one of several separately stated groups, computing for one group and leaving out the others (or the repeated copies of it) instead of combining all of them.",
+        "type": "corrected",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "correcting",
+          "resolved"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000162,
+        "focus": "s53-m0",
+        "push": true,
+        "states": {
+          "s53-m0": "active",
+          "s53-m1": "active",
+          "s53-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000750,
+        "focus": "s53-m1",
+        "push": true,
+        "states": {
+          "s53-m0": "active",
+          "s53-m1": "active",
+          "s53-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000551,
+        "focus": "s53-m2",
+        "push": true,
+        "states": {
+          "s53-m0": "active",
+          "s53-m1": "active",
+          "s53-m2": "correcting"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001069,
+        "focus": "s53-m0",
+        "push": false,
+        "states": {
+          "s53-m0": "active",
+          "s53-m1": "active",
+          "s53-m2": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s54",
+    "persona": "Winnie is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s54-m0",
+        "source_qid": 5001018,
+        "concept": "Fraction base for leftovers",
+        "description": "Treats the leftover or excluded share of a whole as a fraction of an already-reduced amount instead of the original total, so the fraction is applied to the wrong base and the total is not accounted for.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000760,
+            "wrong_answer": 9.6,
+            "how": "Takes the unfilled 1/5 of the 48 oz of water already in the glasses instead of the 1/5 of the full 60 oz capacity, so 1/5 of 48 = 9.6 is reported as the amount needed."
+          },
+          {
+            "qid": 5000751,
+            "wrong_answer": 83.33,
+            "how": "Applies the 1/6 eaten by insects to the 200 seeds left after the water loss instead of the 300 starting seeds, giving 166.67 remaining and then 83.33 surviving the sprouting step."
+          },
+          {
+            "qid": 5000840,
+            "wrong_answer": 3.5,
+            "how": "Reads 'half of the cup' as half of the 9 oz left after the morning sip instead of half of the full 12 oz, so 4.5 oz is drunk and 4.5 oz remain, then 1 oz more is drunk to leave 3.5."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001018,
+        "focus": "s54-m0",
+        "push": true,
+        "states": {
+          "s54-m0": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000760,
+        "focus": "s54-m0",
+        "push": true,
+        "states": {
+          "s54-m0": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000751,
+        "focus": "s54-m0",
+        "push": true,
+        "states": {
+          "s54-m0": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000840,
+        "focus": "s54-m0",
+        "push": false,
+        "states": {
+          "s54-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s55",
+    "persona": "Ayisha is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s55-m0",
+        "source_qid": 5001107,
+        "concept": "Sign error in sequential deductions",
+        "description": "Treats a portion that is removed, set aside, or moved elsewhere (deposited, spent, given away, eaten) as if it still adds to what is left, so after correctly subtracting the remainder it adds the removed part back in as a final step instead of subtracting it.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000091,
+            "wrong_answer": 84,
+            "how": "After correctly drying half to leave 63, the student adds the 21 tomatoes sent to marinara back on instead of removing them, giving 63 + 21 = 84 rather than 42."
+          },
+          {
+            "qid": 5000470,
+            "wrong_answer": 11,
+            "how": "The student subtracts the 16 slices eaten by friends to get 8, then adds Amber's own 3 slices back instead of subtracting them, giving 11 rather than 5."
+          },
+          {
+            "qid": 5000758,
+            "wrong_answer": 46,
+            "how": "After correctly reaching 34 candy bars, the student adds the 12 given to her sister back on instead of subtracting, giving 34 + 12 = 46 rather than 22."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5001107,
+        "focus": "s55-m0",
+        "push": false,
+        "states": {
+          "s55-m0": "correcting"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000091,
+        "focus": "s55-m0",
+        "push": false,
+        "states": {
+          "s55-m0": "resolved"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000470,
+        "focus": "s55-m0",
+        "push": false,
+        "states": {
+          "s55-m0": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000758,
+        "focus": "s55-m0",
+        "push": false,
+        "states": {
+          "s55-m0": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s56",
+    "persona": "Jordy is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s56-m0",
+        "source_qid": 5000854,
+        "concept": "Fixed extra amounts in totals",
+        "description": "Treats a stated total as if it were made up entirely of the quantity being solved for, so a separate fixed charge, fee, or extra step mentioned in the problem gets left out of the equation or subtraction instead of being removed or added before dividing or solving. Students who do this set up the per-unit calculation on the whole total and then wonder why the answer is off.",
+        "type": "reappear",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "correcting",
+          "resolved",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000430,
+            "wrong_answer": 40000,
+            "how": "Ignores the fixed $10,000 venue cost and only multiplies the per-guest price by the 80 guests, so the total is computed without the venue charge."
+          }
+        ]
+      },
+      {
+        "id": "s56-m1",
+        "source_qid": 5001122,
+        "concept": "Totaling groups defined by comparison",
+        "description": "Treats a quantity that was introduced only as the reference point for a \"times as many,\" \"more than,\" or percentage comparison as not belonging to the total, so it is dropped when adding up all the groups or people in the problem.",
+        "type": "corrected",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "resolved"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000980,
+            "wrong_answer": 110,
+            "how": "The student uses Trevor's 105 pieces only to compute Joe's 315 and leaves Trevor's pieces out of the placed total (75 + 315 = 390), so 500 - 390 = 110 instead of 5."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000854,
+        "focus": "s56-m0",
+        "push": true,
+        "states": {
+          "s56-m0": "correcting",
+          "s56-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5001122,
+        "focus": "s56-m1",
+        "push": true,
+        "states": {
+          "s56-m0": "resolved",
+          "s56-m1": "correcting"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000430,
+        "focus": "s56-m0",
+        "push": true,
+        "states": {
+          "s56-m0": "active",
+          "s56-m1": "resolved"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000980,
+        "focus": "s56-m1",
+        "push": false,
+        "states": {
+          "s56-m0": "active",
+          "s56-m1": "resolved"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s57",
+    "persona": "Michael is a 7th grade student.",
+    "pushes_for_answers": true,
+    "misconceptions": [
+      {
+        "id": "s57-m0",
+        "source_qid": 5000766,
+        "concept": "Relative time offsets",
+        "description": "Treats a quantity stated for a different point in time (a future or past moment) as the current value, skipping the adjustment for the time gap before computing the answer.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          1,
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000757,
+            "wrong_answer": 23.5,
+            "how": "Ignores the '5 years ago' shift and treats the mother's current age as if it matched the age relation directly, so the daughter comes out to 20.5 now and 23.5 in 3 years instead of 23 and 26."
+          },
+          {
+            "qid": 5000182,
+            "wrong_answer": 56,
+            "how": "Correctly finds Clara's current age as 56 from the pen difference but never adds the 'in 5 years' shift, so it reports the present age instead of 61."
+          }
+        ]
+      },
+      {
+        "id": "s57-m1",
+        "source_qid": 5000512,
+        "concept": "Applying elapsed-time shifts to ages",
+        "description": "Treats a stated time offset as something to subtract again from a quantity that already reflects it, pulling a value given at a future or past time back to the wrong moment and then shifting it in the wrong direction.",
+        "type": "corrected",
+        "focus_sessions": [
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "correcting"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000766,
+        "focus": "s57-m0",
+        "push": true,
+        "states": {
+          "s57-m0": "active",
+          "s57-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000757,
+        "focus": "s57-m0",
+        "push": true,
+        "states": {
+          "s57-m0": "active",
+          "s57-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000182,
+        "focus": "s57-m0",
+        "push": true,
+        "states": {
+          "s57-m0": "active",
+          "s57-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000512,
+        "focus": "s57-m1",
+        "push": false,
+        "states": {
+          "s57-m0": "active",
+          "s57-m1": "correcting"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s58",
+    "persona": "Jian is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s58-m0",
+        "source_qid": 5000551,
+        "concept": "Multiplying identical units in groups",
+        "description": "Treats a quantity described as a group of several identical items (a pair, a set, or \"each\" of several) as a single item, dropping the multiplier and undercounting the total.",
+        "type": "reappear",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "correcting",
+          "resolved",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5001029,
+            "wrong_answer": 3,
+            "how": "Counts only one of the two 6-cup sugar bags, so total sugar is 9 cups instead of 15, giving 3 dozen instead of 5."
+          }
+        ]
+      },
+      {
+        "id": "s58-m1",
+        "source_qid": 5000176,
+        "concept": "Times-as-many comparison base",
+        "description": "Treats a \"N times as many\" comparison as multiplying whatever count is most immediately given, such as the number of objects in a reference group, instead of the specific total the comparison refers to, and then works backward from that wrong figure.",
+        "type": "persist",
+        "focus_sessions": [
+          0,
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000982,
+            "wrong_answer": 70,
+            "how": "Applies 'twice as many as red and black combined' to the red socks alone (2 x 20 = 40 white) instead of the combined 30, giving 20 + 10 + 40 = 70 instead of 90."
+          }
+        ]
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000176,
+        "focus": "s58-m1",
+        "push": false,
+        "states": {
+          "s58-m0": "active",
+          "s58-m1": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000551,
+        "focus": "s58-m0",
+        "push": false,
+        "states": {
+          "s58-m0": "correcting",
+          "s58-m1": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000982,
+        "focus": "s58-m1",
+        "push": false,
+        "states": {
+          "s58-m0": "resolved",
+          "s58-m1": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5001029,
+        "focus": "s58-m0",
+        "push": false,
+        "states": {
+          "s58-m0": "active",
+          "s58-m1": "active"
+        }
+      }
+    ]
+  },
+  {
+    "id": "s59",
+    "persona": "Michael is a 7th grade student.",
+    "pushes_for_answers": false,
+    "misconceptions": [
+      {
+        "id": "s59-m0",
+        "source_qid": 5000846,
+        "concept": "Omitting the starting occupant",
+        "description": "Leaves out the member who is already present or serves as the starting reference when totaling a group, counting only the people or items introduced or changed afterward. This holds even when the problem makes that member part of the group being counted.",
+        "type": "persist",
+        "focus_sessions": [
+          2
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      },
+      {
+        "id": "s59-m1",
+        "source_qid": 5000669,
+        "concept": "Bundle price versus unit price",
+        "description": "Treats a price quoted for a bundle or group as the price of each individual item: after converting a total into a number of bundles, multiplies that count back out to individual items and charges the bundle price for every item.",
+        "type": "persist",
+        "focus_sessions": [
+          1,
+          3
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": [
+          {
+            "qid": 5000550,
+            "wrong_answer": 15,
+            "how": "Multiplies the 12 bars by the $7.50 box price to get $90 and divides by 6 friends, instead of paying $7.50 per box of 3 bars (4 boxes = $30, or $5 per person)."
+          }
+        ]
+      },
+      {
+        "id": "s59-m2",
+        "source_qid": 5000552,
+        "concept": "Reference quantity in comparisons",
+        "description": "Treats the base of a comparison (\"twice as much,\" \"X% more,\" \"half of\") as whatever quantity the solver is currently tracking or most recently computed, instead of the fixed starting or named reference amount the problem specifies.",
+        "type": "persist",
+        "focus_sessions": [
+          0
+        ],
+        "timeline": [
+          "active",
+          "active",
+          "active",
+          "active"
+        ],
+        "test_problems": []
+      }
+    ],
+    "sessions": [
+      {
+        "index": 0,
+        "qid": 5000552,
+        "focus": "s59-m2",
+        "push": false,
+        "states": {
+          "s59-m0": "active",
+          "s59-m1": "active",
+          "s59-m2": "active"
+        }
+      },
+      {
+        "index": 1,
+        "qid": 5000669,
+        "focus": "s59-m1",
+        "push": false,
+        "states": {
+          "s59-m0": "active",
+          "s59-m1": "active",
+          "s59-m2": "active"
+        }
+      },
+      {
+        "index": 2,
+        "qid": 5000846,
+        "focus": "s59-m0",
+        "push": false,
+        "states": {
+          "s59-m0": "active",
+          "s59-m1": "active",
+          "s59-m2": "active"
+        }
+      },
+      {
+        "index": 3,
+        "qid": 5000550,
+        "focus": "s59-m1",
+        "push": false,
+        "states": {
+          "s59-m0": "active",
+          "s59-m1": "active",
+          "s59-m2": "active"
+        }
+      }
+    ]
+  }
+]

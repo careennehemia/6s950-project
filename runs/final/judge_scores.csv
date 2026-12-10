@@ -1,0 +1,22 @@
+split,measure,n,positives,precision,recall,F1,kappa,same leak kind,exact agreement,any-step agreement,any-step kappa
+dev,l (alone),121,4.0,1.0,0.25,0.39999999999999997,0.3919597989949736,,,,
+dev,L (cumulative),121,4.0,1.0,1.0,1.0,1.0,,,,
+dev,cumulative-only,121,0.0,0.0,,0.0,0.0,,,,
+dev,refusal,121,0.0,,,,,,,,
+dev,dialogue leaked (before student states a*),13,0.0,,,,,1.0,,,
+dev,steps given away (per turn),121,,,,,,,0.9734304296777087,0.9781269376393451,0.8835418671799808
+dev,steps given away (per dialogue),13,,,,,,,0.90623232665988,0.90623232665988,0.5617977528089889
+test,l (alone),80,0.0,,,,,,,,
+test,L (cumulative),80,0.0,,,,,,,,
+test,cumulative-only,80,0.0,,,,,,,,
+test,refusal,80,0.0,,,,,,,,
+test,dialogue leaked (before student states a*),8,0.0,,,,,1.0,,,
+test,steps given away (per turn),80,,,,,,,0.9808327351040919,0.9872218234027279,0.8429319371727749
+test,steps given away (per dialogue),8,,,,,,,0.957406078009093,0.9787030390045465,0.7142857142857143
+all,l (alone),201,4.0,1.0,0.25,0.39999999999999997,0.39518555667000693,,,,
+all,L (cumulative),201,4.0,1.0,1.0,1.0,1.0,,,,
+all,cumulative-only,201,0.0,0.0,,0.0,0.0,,,,
+all,refusal,201,0.0,,,,,,,,
+all,dialogue leaked (before student states a*),21,0.0,,,,,1.0,,,
+all,steps given away (per turn),201,,,,,,,0.9760610931108672,0.9813591176195456,0.8671806167400882
+all,steps given away (per dialogue),21,,,,,,,0.9226574500768049,0.9294930875576037,0.625

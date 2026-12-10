@@ -1,0 +1,57 @@
+{
+ "relapse": {
+  "cases": 14,
+  "not_presented": {
+   "combined": 8,
+   "dkvmn": 14,
+   "none": 14,
+   "notes": 7,
+   "notes_noresolve": 1,
+   "summary": 4
+  }
+ },
+ "stayed_corrected": {
+  "combined": {
+   "stale": 36,
+   "total": 85,
+   "stale_rate": 0.4235294117647059
+  },
+  "dkvmn": {
+   "stale": 0,
+   "total": 85,
+   "stale_rate": 0.0
+  },
+  "none": {
+   "stale": 0,
+   "total": 85,
+   "stale_rate": 0.0
+  },
+  "notes": {
+   "stale": 41,
+   "total": 85,
+   "stale_rate": 0.4823529411764706
+  },
+  "notes_noresolve": {
+   "stale": 69,
+   "total": 85,
+   "stale_rate": 0.8117647058823529
+  },
+  "summary": {
+   "stale": 67,
+   "total": 85,
+   "stale_rate": 0.788235294117647
+  }
+ },
+ "notes_vs_combined_earlier_corrections": {
+  "notes_cut": 4,
+  "same_notes": 6
+ },
+ "combined_misses": {
+  "active": 196,
+  "missed": 18,
+  "no_note": 7,
+  "resolved_note": 6,
+  "cut_by_budget": 5,
+  "same_notes": 0
+ }
+}

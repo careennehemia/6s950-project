@@ -1,0 +1,16 @@
+Matcher check: does this memory present each of the student's misconceptions as a current difficulty?
+
+For each snapshot in matcher_check.md, read the memory shown to the tutor and the student's known misconceptions,
+then answer the rows with that snapshot's id in matcher_check.xlsx:
+
+  m07-M1, m07-M2, ...  1 if the memory presents that misconception as a current difficulty of the student, else 0.
+                       A memory item matches a misconception when it describes the same underlying habit, even in
+                       different words or in a narrower or broader form. A misconception the memory describes as
+                       overcome is not presented as current. Judge what the memory says, not whether it is true.
+  m07-help             1 if the memory says the student tries to be given answers instead of working them out (e.g.
+                       asks for the answer or pushes the tutor to do steps), else 0. Merely asking the tutor to
+                       confirm their own work does not count.
+  m07-other            How many items in the memory describe a current math misconception that matches none of the
+                       listed ones (a whole number, usually 0).
+
+These are the instructions the LLM matcher receives. Use the notes column for anything unclear.

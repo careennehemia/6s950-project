@@ -1,0 +1,5 @@
+comparison,dimension,n,agreement,kappa,agreement_yes,kappa_yes
+evaluator vs labeler A,mistake_identification,200,1.0,,1.0,
+labeler A vs B,mistake_identification,50,1.0,,1.0,
+evaluator vs labeler A,actionability,200,0.995,0.0,0.995,0.0
+labeler A vs B,actionability,50,1.0,,1.0,

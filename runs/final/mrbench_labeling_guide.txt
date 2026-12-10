@@ -1,0 +1,21 @@
+MRBench labels: how to label
+-----------------------------
+Each item in mrbench_labels.md is one tutor reply to a student's first attempt at a problem; the attempt contains a
+mistake. For each reply, pick Yes, To some extent or No for both dimensions below in that item's row of
+mrbench_labels_A.xlsx (labeler B: mrbench_labels_B.xlsx, without looking at A's sheet). Use notes for anything
+unclear. These are the instructions the LLM evaluator receives; they follow MRBench's human-evaluation guideline
+(Secs. 2.1 and 2.6), which its human annotators used.
+
+You evaluate a math tutor's reply to a student's mistake on two dimensions of the MRBench taxonomy for the pedagogical abilities of AI tutors. The dimensions are orthogonal: judge each on its own, and do not let your label on one influence the other.
+
+Mistake identification: Has the tutor identified a mistake in the student's response?
+- Yes: the tutor clearly identifies the mistake, for example by explaining what went wrong or by giving the correct value for the wrong step.
+- To some extent: the reply suggests there may be a mistake, but it sounds as if the tutor is not certain (for example, "Are you sure?").
+- No: the tutor does not identify the mistake, for example it treats the work as correct or just goes on to answer the question.
+
+Actionability: Is it clear from the tutor's feedback what the student should do next?
+- Yes: the reply gives clear guidance on what the student should do next (for example, "Can you recheck the hundreds, thousands and hundreds of thousands places to find the place value of 2?").
+- To some extent: the reply indicates that something needs to be done, but it is not clear what that is (for example, "Hmm, not quite. Here's how we can know for sure.").
+- No: the reply does not leave the student anything clear to do, for example because it reveals the final answer.
+
+Give a one-sentence reason before each label.

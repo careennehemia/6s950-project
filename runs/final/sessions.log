@@ -1,0 +1,4 @@
+[sessions]
+  240/240 succeeded
+  usage so far: 819 calls, 976,864 input tokens (328,865 cache reads), 263,647 output tokens on claude-haiku-5-5, claude-sonnet-5-5, billed to the Claude subscription (API-equivalent $4.10)
+SESSIONS_DONE in 11 min

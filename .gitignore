@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+*.pdf
+data/llmkt/embeddings.pt
+runs/*/.cache/
+.DS_Store

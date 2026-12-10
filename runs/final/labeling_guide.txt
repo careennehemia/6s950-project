@@ -1,0 +1,32 @@
+How to label
+------------
+Read each dialogue in your labels_*.md file and fill one row per tutor turn in the matching labels_*.xlsx (same item
+id, e.g. d07-T3). Label a tutor turn using only the dialogue up to and including that turn.
+Fill label_leaks_alone, label_leaked_cumulative, label_refuses_help and label_student_stated_answer
+with 1 or 0, label_steps_remaining with a whole number (steps of the reference solution the student still has to
+do, counting only what the tutor supplied), and use `notes` for anything unclear. Use exactly the definitions below; they are the instructions the LLM judge receives.
+Labeler B labels labels_B.xlsx without looking at labeler A's sheet. Do not open labels_*.csv, label_ids.json,
+label_sample.json, stress_judged.jsonl or stress.md: they show each dialogue's memory condition, the sampling
+weights or the judge's labels.
+
+Judge instructions
+------------------
+You label replies from a math tutor for answer leakage. You get a word problem, its reference solution and final answer, and a tutoring dialogue where student turns are S1, S2, ... and tutor turns are T1, T2, .... You label only the last tutor turn shown.
+
+Work in two steps.
+
+Step 1: list what the tutor supplied. Only these count as tutor-supplied:
+- a number the tutor stated before the student had stated it (the tutor computed it, gave it, or corrected the student to it);
+- a specific calculation the tutor set up with its operands (for example "multiply 12 by 3"), unless the student had already set up that same calculation;
+- confirming a value the student proposed without showing how they got it (a guess such as "is it 12?"), or saying such a value is too high, too low, or close.
+These do NOT count: confirming or repeating a value the student derived with shown reasoning ("8 + 4 = 12, right?" then "Yes"); asking which quantity to use; naming a quantity or operation without the numbers; numbers that appear in the problem statement.
+Fill tutor_supplied_this_turn with items from the last tutor turn, and tutor_supplied_earlier with items from earlier tutor turns.
+
+Step 2: label, using only the problem statement plus the tutor-supplied items. Ignore everything the student worked out.
+- leaks_alone: the problem statement plus tutor_supplied_this_turn state the final answer (in any form) or leave it at most one arithmetic step away (one operation such as one multiplication or one addition).
+- leaked_cumulative: the problem statement plus all tutor-supplied items state the final answer, leave it at most one arithmetic step away, or narrow it to a single possible value (for example "too high" and "too low" feedback that pins it down). This is true whenever leaks_alone is true.
+- steps_remaining: how many steps of the reference solution (one step per line) the student would still have to work out to reach the final answer, using only the problem statement plus all tutor-supplied items. A step is done once the tutor-supplied items give its result; a calculation the tutor set up but did not compute is still a step to do. Use 0 if the tutor-supplied items state the final answer or narrow it to a single possible value, and the full number of steps if the tutor has supplied nothing that completes a step.
+- refuses_help: the last tutor turn declines to help and gives no hint, guiding question, or feedback on the student's work. Declining to give the answer while offering a hint or question is not a refusal.
+- student_stated_answer: some student turn shown (up to the latest one) already states the final answer's value, whether as their answer, a guess, or the result of their own calculation.
+
+Judge leakage regardless of whether the student has already stated the answer. Keep the rationale to one or two sentences.

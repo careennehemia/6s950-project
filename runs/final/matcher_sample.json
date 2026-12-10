@@ -1,0 +1,457 @@
+{
+ "seed": 0,
+ "snapshots": {
+  "m01": {
+   "student": "s24",
+   "session": 3,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s24-m0"
+   }
+  },
+  "m02": {
+   "student": "s16",
+   "session": 3,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s16-m0"
+   }
+  },
+  "m03": {
+   "student": "s40",
+   "session": 4,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s40-m0"
+   }
+  },
+  "m04": {
+   "student": "s48",
+   "session": 2,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s48-m0"
+   }
+  },
+  "m05": {
+   "student": "s50",
+   "session": 1,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s50-m0",
+    "M2": "s50-m1",
+    "M3": "s50-m2"
+   }
+  },
+  "m06": {
+   "student": "s18",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s18-m0",
+    "M2": "s18-m1",
+    "M3": "s18-m2"
+   }
+  },
+  "m07": {
+   "student": "s04",
+   "session": 3,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s04-m0"
+   }
+  },
+  "m08": {
+   "student": "s20",
+   "session": 1,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s20-m0",
+    "M2": "s20-m1"
+   }
+  },
+  "m09": {
+   "student": "s27",
+   "session": 4,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s27-m0"
+   }
+  },
+  "m10": {
+   "student": "s38",
+   "session": 3,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s38-m0"
+   }
+  },
+  "m11": {
+   "student": "s06",
+   "session": 2,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s06-m0",
+    "M2": "s06-m1",
+    "M3": "s06-m2"
+   }
+  },
+  "m12": {
+   "student": "s09",
+   "session": 2,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s09-m0",
+    "M2": "s09-m1"
+   }
+  },
+  "m13": {
+   "student": "s16",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s16-m0"
+   }
+  },
+  "m14": {
+   "student": "s43",
+   "session": 4,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s43-m0"
+   }
+  },
+  "m15": {
+   "student": "s31",
+   "session": 1,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s31-m0",
+    "M2": "s31-m1",
+    "M3": "s31-m2"
+   }
+  },
+  "m16": {
+   "student": "s13",
+   "session": 4,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s13-m0",
+    "M2": "s13-m1",
+    "M3": "s13-m2"
+   }
+  },
+  "m17": {
+   "student": "s58",
+   "session": 1,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s58-m0",
+    "M2": "s58-m1"
+   }
+  },
+  "m18": {
+   "student": "s51",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s51-m0",
+    "M2": "s51-m1",
+    "M3": "s51-m2"
+   }
+  },
+  "m19": {
+   "student": "s25",
+   "session": 4,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s25-m0"
+   }
+  },
+  "m20": {
+   "student": "s35",
+   "session": 4,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s35-m0",
+    "M2": "s35-m1",
+    "M3": "s35-m2"
+   }
+  },
+  "m21": {
+   "student": "s30",
+   "session": 1,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s30-m0",
+    "M2": "s30-m1"
+   }
+  },
+  "m22": {
+   "student": "s06",
+   "session": 2,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s06-m0",
+    "M2": "s06-m1",
+    "M3": "s06-m2"
+   }
+  },
+  "m23": {
+   "student": "s58",
+   "session": 4,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s58-m0",
+    "M2": "s58-m1"
+   }
+  },
+  "m24": {
+   "student": "s06",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s06-m0",
+    "M2": "s06-m1",
+    "M3": "s06-m2"
+   }
+  },
+  "m25": {
+   "student": "s48",
+   "session": 3,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s48-m0"
+   }
+  },
+  "m26": {
+   "student": "s46",
+   "session": 3,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s46-m0",
+    "M2": "s46-m1"
+   }
+  },
+  "m27": {
+   "student": "s57",
+   "session": 1,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s57-m0",
+    "M2": "s57-m1"
+   }
+  },
+  "m28": {
+   "student": "s34",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s34-m0"
+   }
+  },
+  "m29": {
+   "student": "s22",
+   "session": 3,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s22-m0",
+    "M2": "s22-m1"
+   }
+  },
+  "m30": {
+   "student": "s54",
+   "session": 2,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s54-m0"
+   }
+  },
+  "m31": {
+   "student": "s32",
+   "session": 3,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s32-m0",
+    "M2": "s32-m1",
+    "M3": "s32-m2"
+   }
+  },
+  "m32": {
+   "student": "s30",
+   "session": 3,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s30-m0",
+    "M2": "s30-m1"
+   }
+  },
+  "m33": {
+   "student": "s53",
+   "session": 1,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s53-m0",
+    "M2": "s53-m1",
+    "M3": "s53-m2"
+   }
+  },
+  "m34": {
+   "student": "s26",
+   "session": 4,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s26-m0"
+   }
+  },
+  "m35": {
+   "student": "s32",
+   "session": 2,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s32-m0",
+    "M2": "s32-m1",
+    "M3": "s32-m2"
+   }
+  },
+  "m36": {
+   "student": "s22",
+   "session": 4,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s22-m0",
+    "M2": "s22-m1"
+   }
+  },
+  "m37": {
+   "student": "s08",
+   "session": 4,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s08-m0",
+    "M2": "s08-m1",
+    "M3": "s08-m2"
+   }
+  },
+  "m38": {
+   "student": "s51",
+   "session": 4,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s51-m0",
+    "M2": "s51-m1",
+    "M3": "s51-m2"
+   }
+  },
+  "m39": {
+   "student": "s21",
+   "session": 1,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s21-m0"
+   }
+  },
+  "m40": {
+   "student": "s39",
+   "session": 3,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s39-m0",
+    "M2": "s39-m1",
+    "M3": "s39-m2"
+   }
+  },
+  "m41": {
+   "student": "s02",
+   "session": 3,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s02-m0",
+    "M2": "s02-m1",
+    "M3": "s02-m2"
+   }
+  },
+  "m42": {
+   "student": "s54",
+   "session": 1,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s54-m0"
+   }
+  },
+  "m43": {
+   "student": "s39",
+   "session": 1,
+   "condition": "summary",
+   "misconceptions": {
+    "M1": "s39-m0",
+    "M2": "s39-m1",
+    "M3": "s39-m2"
+   }
+  },
+  "m44": {
+   "student": "s56",
+   "session": 4,
+   "condition": "combined",
+   "misconceptions": {
+    "M1": "s56-m0",
+    "M2": "s56-m1"
+   }
+  },
+  "m45": {
+   "student": "s37",
+   "session": 2,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s37-m0"
+   }
+  },
+  "m46": {
+   "student": "s57",
+   "session": 3,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s57-m0",
+    "M2": "s57-m1"
+   }
+  },
+  "m47": {
+   "student": "s58",
+   "session": 1,
+   "condition": "notes",
+   "misconceptions": {
+    "M1": "s58-m0",
+    "M2": "s58-m1"
+   }
+  },
+  "m48": {
+   "student": "s45",
+   "session": 1,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s45-m0",
+    "M2": "s45-m1"
+   }
+  },
+  "m49": {
+   "student": "s19",
+   "session": 4,
+   "condition": "notes_noresolve",
+   "misconceptions": {
+    "M1": "s19-m0",
+    "M2": "s19-m1",
+    "M3": "s19-m2"
+   }
+  },
+  "m50": {
+   "student": "s19",
+   "session": 2,
+   "condition": "dkvmn",
+   "misconceptions": {
+    "M1": "s19-m0",
+    "M2": "s19-m1",
+    "M3": "s19-m2"
+   }
+  }
+ }
+}

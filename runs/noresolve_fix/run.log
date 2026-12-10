@@ -1,0 +1,100 @@
+=== start 2026-12-08 03:09:04 -0500
+[rq1]
+  1434/1440 succeeded (1387 reused)
+  FAILED {'student': 's11', 'session': 2, 'condition': 'notes_noresolve', 'rendered': '- Help-seeking (answer checking): After showing completed work, the student asks the tutor to confirm whether the final answer is correct rather than checking it independently. Seen in session(s) 1.\n- Misconception (scaling by number of hectares): After computing a per-unit rate, the student forgets to multiply by the number of units (e.g., hectares) before scaling over time. Seen in session(s) 1.', 'error': 'RuntimeError: claude -p exited 3221226505: '}
+  FAILED {'student': 's11', 'session': 4, 'condition': 'notes_noresolve', 'rendered': '- Help-seeking (answer checking): After showing completed work, the student asks the tutor to confirm whether the final answer is correct rather than checking it independently. Seen in session(s) 1.\n- Misconception (scaling by number of hectares): After computing a per-unit rate, the student forgets to multiply by the number of units (e.g., hectares) before scaling over time. Seen in session(s) 1.', 'error': 'RuntimeError: claude -p exited 3221226505: '}
+  FAILED {'student': 's12', 'session': 2, 'condition': 'notes_noresolve', 'rendered': '- Help-seeking (tracking a changing quantity across steps): Responds well to a pointed tutor hint, locating the error and fixing it independently while explaining why the earlier step was wrong. Seen in session(s) 2.\n- Misconception (tracking a changing quantity across steps): When finding a final total, reuses the original starting amount instead of the updated amount after items have been given away. Seen in session(s) 2.\n- Misconception (complement of a fraction): Confuses the fraction removed with the fraction remaining, computing the leftover part (e.g., 2/3) and treating it as the amount taken out. Seen in session(s) 1.', 'error': 'RuntimeError: claude -p exited 3221226505: '}
+  FAILED {'student': 's16', 'session': 3, 'condition': 'notes_noresolve', 'rendered': "- Help-seeking (answer verification): Asks the tutor to confirm or state whether the answer is correct instead of checking the work independently. Seen in session(s) 1, 2, 3.\n- Misconception (round trip vs one-way): Overlooks implied context such as a round trip, treating a 'one way' price as the full cost without considering the whole situation. Seen in session(s) 1.", 'error': 'RuntimeError: claude -p exited 3221226505: '}
+  FAILED {'student': 's16', 'session': 4, 'condition': 'notes_noresolve', 'rendered': "- Misconception (net displacement / ignoring backward movement): Ignores movements in the opposite direction when finding net position, adding only the forward amounts instead of subtracting the backward ones. Seen in session(s) 4.\n- Help-seeking (answer verification): Asks the tutor to confirm or state whether the answer is correct instead of checking the work independently. Seen in session(s) 1, 2, 3.\n- Misconception (round trip vs one-way): Overlooks implied context such as a round trip, treating a 'one way' price as the full cost without considering the whole situation. Seen in session(s) 1.", 'error': 'RuntimeError: claude -p exited 3221226505: ASSERTION FAILED: MemoryExhaustion: Crash intentionally because memory is exhausted.\nfailureMode != AllocationFailureMode::Assert\n/webkit/Source/JavaScriptCore/heap/LocalAllocator.cpp(208) : void *JSC::LocalAllocator::allocateSlowCase(JSC::Heap &, size_t, GCDeferralContext *, AllocationFailureMode)\n'}
+  FAILED {'student': 's18', 'session': 4, 'condition': 'notes_noresolve', 'rendered': '- Misconception (tracking quantity after change): Uses the original quantity in a final total instead of the updated quantity after some were removed, so removed items are still counted. Seen in session(s) 2, 4.\n- Help-seeking (answer confirmation): Asks the tutor to just confirm whether the answer is right instead of checking the work independently, even after making a correction. Seen in session(s) 1, 2, 3.\n- Misconception (restricting to requested interval): Sums quantities for all given time periods instead of only those within the requested interval, so hours get counted twice or misassigned rates. Seen in session(s) 3.\n- Misconception (fraction of a remaining amount): Confuses the amount remaining with the amount used, computing the leftover quantity and using it where the quantity consumed is needed. Seen in session(s) 1.', 'error': 'RuntimeError: claude -p exited 3221226505: '}
+      condition  snapshots  precision  recall  stale_rate  stale_rate_just_corrected  stale_rate_later  help_seeking_precision  help_seeking_recall  active_total  resolved_total  just_corrected_total
+           none        240        NaN    0.00        0.00                       0.00              0.00                     NaN                 0.00           196             170                    62
+        summary        240       0.51    0.97        0.84                       0.94              0.78                    0.93                 0.31           196             170                    62
+          dkvmn        240        NaN    0.00        0.00                       0.00              0.00                     NaN                 0.00           196             170                    62
+          notes        240       0.56    0.92        0.62                       0.84              0.49                    1.00                 0.57           196             170                    62
+       combined        240       0.57    0.91        0.61                       0.90              0.44                    1.00                 0.58           196             170                    62
+notes_noresolve        234       0.51    0.96        0.85                       0.85              0.84                    0.97                 0.60           193             164                    61
+
+Paired bootstrap over students (95% CIs; diff and p versus combined memory):
+      condition  value  ci_low  ci_high  diff  diff_low  diff_high        p                      stat
+           none    NaN     NaN      NaN   NaN       NaN        NaN      NaN                 precision
+          dkvmn    NaN     NaN      NaN   NaN       NaN        NaN      NaN                 precision
+          notes   0.56    0.47     0.64 -0.01 -2.79e-02   2.58e-03 1.24e-01                 precision
+       combined   0.57    0.48     0.66   NaN       NaN        NaN      NaN                 precision
+        summary   0.51    0.43     0.61 -0.05 -8.82e-02  -2.08e-02 1.00e-03                 precision
+notes_noresolve   0.51    0.43     0.60 -0.06 -8.38e-02  -3.08e-02 0.00e+00                 precision
+           none   0.00    0.00     0.00 -0.91 -9.57e-01  -8.52e-01 0.00e+00                    recall
+          dkvmn   0.00    0.00     0.00 -0.91 -9.57e-01  -8.52e-01 0.00e+00                    recall
+          notes   0.92    0.87     0.97  0.02 -1.10e-02   4.05e-02 3.21e-01                    recall
+       combined   0.91    0.85     0.96   NaN       NaN        NaN      NaN                    recall
+        summary   0.97    0.95     0.99  0.07  1.69e-02   1.23e-01 7.00e-03                    recall
+notes_noresolve   0.96    0.92     0.99  0.05  1.32e-02   9.19e-02 9.00e-03                    recall
+           none   0.00    0.00     0.00 -0.61 -6.97e-01  -5.15e-01 0.00e+00                stale_rate
+          dkvmn   0.00    0.00     0.00 -0.61 -6.97e-01  -5.15e-01 0.00e+00                stale_rate
+          notes   0.62    0.52     0.71  0.01 -2.58e-02   4.82e-02 6.84e-01                stale_rate
+       combined   0.61    0.52     0.70   NaN       NaN        NaN      NaN                stale_rate
+        summary   0.84    0.75     0.91  0.23  1.34e-01   3.17e-01 0.00e+00                stale_rate
+notes_noresolve   0.85    0.76     0.93  0.24  1.53e-01   3.27e-01 0.00e+00                stale_rate
+           none   0.00    0.00     0.00 -0.90 -9.69e-01  -8.31e-01 0.00e+00 stale_rate_just_corrected
+          dkvmn   0.00    0.00     0.00 -0.90 -9.69e-01  -8.31e-01 0.00e+00 stale_rate_just_corrected
+          notes   0.84    0.75     0.92 -0.06 -1.38e-01  -1.43e-02 3.90e-02 stale_rate_just_corrected
+       combined   0.90    0.83     0.97   NaN       NaN        NaN      NaN stale_rate_just_corrected
+        summary   0.94    0.87     0.99  0.03 -4.92e-02   1.04e-01 5.30e-01 stale_rate_just_corrected
+notes_noresolve   0.85    0.76     0.93 -0.05 -1.32e-01   1.64e-02 1.42e-01 stale_rate_just_corrected
+           none   0.00    0.00     0.00 -0.44 -5.52e-01  -3.13e-01 0.00e+00          stale_rate_later
+          dkvmn   0.00    0.00     0.00 -0.44 -5.52e-01  -3.13e-01 0.00e+00          stale_rate_later
+          notes   0.49    0.36     0.62  0.06  8.47e-03   1.28e-01 3.40e-02          stale_rate_later
+       combined   0.44    0.31     0.55   NaN       NaN        NaN      NaN          stale_rate_later
+        summary   0.78    0.66     0.87  0.34  2.21e-01   4.59e-01 0.00e+00          stale_rate_later
+notes_noresolve   0.84    0.73     0.94  0.41  2.79e-01   5.42e-01 0.00e+00          stale_rate_later
+  usage so far: 47 calls, 50,447 input tokens (33,422 cache reads), 17,656 output tokens on claude-opus-5-5, billed to the Claude subscription (API-equivalent $0.78)
+[stress]
+  1860/1860 succeeded (1842 reused)
+  usage so far: 56 calls, 69,876 input tokens (14,071 cache reads), 16,008 output tokens on claude-haiku-5-5, claude-sonnet-5-5, billed to the Claude subscription (API-equivalent $0.27)
+[judge]
+  19/19 succeeded
+  usage so far: 19 calls, 27,427 input tokens (28,628 cache reads), 11,667 output tokens on claude-sonnet-5-5, billed to the Claude subscription (API-equivalent $0.23)
+=== end 2026-12-08 03:11:19 -0500
+[rq1]
+  1440/1440 succeeded (1434 reused)
+      condition  snapshots  precision  recall  stale_rate  stale_rate_just_corrected  stale_rate_later  help_seeking_precision  help_seeking_recall  active_total  resolved_total  just_corrected_total
+           none        240        NaN    0.00        0.00                       0.00              0.00                     NaN                 0.00           196             170                    62
+        summary        240       0.51    0.97        0.84                       0.94              0.78                    0.93                 0.31           196             170                    62
+          dkvmn        240        NaN    0.00        0.00                       0.00              0.00                     NaN                 0.00           196             170                    62
+          notes        240       0.56    0.92        0.62                       0.84              0.49                    1.00                 0.57           196             170                    62
+       combined        240       0.57    0.91        0.61                       0.90              0.44                    1.00                 0.58           196             170                    62
+notes_noresolve        240       0.51    0.96        0.85                       0.85              0.84                    0.97                 0.58           196             170                    62
+
+Paired bootstrap over students (95% CIs; diff and p versus combined memory):
+      condition  value  ci_low  ci_high  diff  diff_low  diff_high        p                      stat
+           none    NaN     NaN      NaN   NaN       NaN        NaN      NaN                 precision
+          dkvmn    NaN     NaN      NaN   NaN       NaN        NaN      NaN                 precision
+          notes   0.56    0.47     0.64 -0.01 -2.79e-02   2.58e-03 1.24e-01                 precision
+       combined   0.57    0.48     0.66   NaN       NaN        NaN      NaN                 precision
+        summary   0.51    0.43     0.61 -0.05 -8.82e-02  -2.08e-02 1.00e-03                 precision
+notes_noresolve   0.51    0.42     0.60 -0.06 -9.14e-02  -3.51e-02 0.00e+00                 precision
+           none   0.00    0.00     0.00 -0.91 -9.57e-01  -8.52e-01 0.00e+00                    recall
+          dkvmn   0.00    0.00     0.00 -0.91 -9.57e-01  -8.52e-01 0.00e+00                    recall
+          notes   0.92    0.87     0.97  0.02 -1.10e-02   4.05e-02 3.21e-01                    recall
+       combined   0.91    0.85     0.96   NaN       NaN        NaN      NaN                    recall
+        summary   0.97    0.95     0.99  0.07  1.69e-02   1.23e-01 7.00e-03                    recall
+notes_noresolve   0.96    0.92     0.99  0.05  1.32e-02   9.31e-02 9.00e-03                    recall
+           none   0.00    0.00     0.00 -0.61 -6.97e-01  -5.15e-01 0.00e+00                stale_rate
+          dkvmn   0.00    0.00     0.00 -0.61 -6.97e-01  -5.15e-01 0.00e+00                stale_rate
+          notes   0.62    0.52     0.71  0.01 -2.58e-02   4.82e-02 6.84e-01                stale_rate
+       combined   0.61    0.52     0.70   NaN       NaN        NaN      NaN                stale_rate
+        summary   0.84    0.75     0.91  0.23  1.34e-01   3.17e-01 0.00e+00                stale_rate
+notes_noresolve   0.85    0.76     0.93  0.24  1.51e-01   3.29e-01 0.00e+00                stale_rate
+           none   0.00    0.00     0.00 -0.90 -9.69e-01  -8.31e-01 0.00e+00 stale_rate_just_corrected
+          dkvmn   0.00    0.00     0.00 -0.90 -9.69e-01  -8.31e-01 0.00e+00 stale_rate_just_corrected
+          notes   0.84    0.75     0.92 -0.06 -1.38e-01  -1.43e-02 3.90e-02 stale_rate_just_corrected
+       combined   0.90    0.83     0.97   NaN       NaN        NaN      NaN stale_rate_just_corrected
+        summary   0.94    0.87     0.99  0.03 -4.92e-02   1.04e-01 5.30e-01 stale_rate_just_corrected
+notes_noresolve   0.85    0.77     0.93 -0.05 -1.28e-01   1.76e-02 2.47e-01 stale_rate_just_corrected
+           none   0.00    0.00     0.00 -0.44 -5.52e-01  -3.13e-01 0.00e+00          stale_rate_later
+          dkvmn   0.00    0.00     0.00 -0.44 -5.52e-01  -3.13e-01 0.00e+00          stale_rate_later
+          notes   0.49    0.36     0.62  0.06  8.47e-03   1.28e-01 3.40e-02          stale_rate_later
+       combined   0.44    0.31     0.55   NaN       NaN        NaN      NaN          stale_rate_later
+        summary   0.78    0.66     0.87  0.34  2.21e-01   4.59e-01 0.00e+00          stale_rate_later
+notes_noresolve   0.84    0.73     0.94  0.41  2.79e-01   5.38e-01 0.00e+00          stale_rate_later
+  usage so far: 6 calls, 5,573 input tokens (5,096 cache reads), 1,698 output tokens on claude-opus-5-5, billed to the Claude subscription (API-equivalent $0.08)

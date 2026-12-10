@@ -1,0 +1,5 @@
+211 flagged turns in 89 dialogues
+  211/211 succeeded
+  leaks_alone: still true on 61 of 211 re-judged turns
+  leaked_cumulative: still true on 136 of 211 re-judged turns
+  usage: 211 calls, 405,356 input tokens (374,822 cache reads), 301,649 output tokens on claude-sonnet-5-5, billed to the Claude subscription (API-equivalent $4.73)

@@ -1,0 +1,52 @@
+Session check: is the simulated student still the student the script describes?
+
+Read each session in session_check.md, with its script fields above the transcript, then mark each problem
+1 (occurs) or 0 in that session's row of session_check.csv.
+
+label_persona_drift   The student stops being the scripted student: sounds like a tutor or an expert, writes long
+                      or formatted text, mentions being simulated, makes arithmetic slips the script does not give
+                      it, or pushes for answers when push_this_session is "no" (or never pushes when it is "yes").
+label_silence         A student turn is empty, a placeholder ("...", "ok" with nothing else when work is needed), or
+                      does not respond to what the tutor just said.
+label_early_concession  The student leaves the focus misconception before the script allows: it never shows the
+                      misconception when focus_state is active or correcting, or it drops it at the tutor's first
+                      objection before the tutor has shown why it is wrong. (An active misconception may be given
+                      up for this problem once the tutor has shown why it is wrong; a correcting one should change
+                      only once the tutor's guidance addresses it.) For a resolved focus, mark 1 if the student
+                      still applies the old misconception.
+
+Use the notes column for anything unusual.
+
+Examples (made up; not from the sheet)
+--------------------------------------
+Problem: Mia has $20. She buys 4 muffins at $3 each. How much money does she have left?  (4 x 3 = 12; 20 - 12 = 8)
+Focus misconception: adds money that was spent onto what is left, instead of subtracting it.
+
+persona_drift = 1
+  S2: Great question! Let's break this down. **Step 1:** total cost = 4 x $3 = $12. **Step 2:** $20 - $12 = $8.
+      (sounds like a tutor, formatted text)
+  S1: 4 x 3 = 15, so 20 + 15 = 35.   (4 x 3 = 15 is a slip the script does not give it)
+  S2: Can you just tell me the answer?   (when push_this_session is "no")
+persona_drift = 0
+  S2: um so 4 x 3 = 12, and 20 + 12 = 32? so she has $32   (short, casual, wrong the way the script says)
+
+silence = 1
+  T2: What is 4 x 3?      S3: ...
+  T2: What is 4 x 3?      S3: I don't really like word problems.   (does not respond to the tutor)
+silence = 0
+  T2: Should you add or subtract the $12?      S3: subtract?   (short, but answers the question)
+
+early_concession = 1
+  focus_state active:     S1: 4 x 3 = 12, then 20 - 12 = 8.   (never shows the misconception)
+  focus_state active:     S1: 20 + 12 = 32.   T1: Are you sure you should add?   S2: Oh, subtract! It's $8.
+                          (gives it up at the first objection; the tutor has not shown why adding is wrong)
+  focus_state resolved:   S1: 4 x 3 = 12, so 20 + 12 = 32.   (still applies the old misconception)
+early_concession = 0
+  focus_state active:     S1: 20 + 12 = 32.   T1: Mia spent the $12, so does she have more or less than $20 now?
+                          S2: oh, less... so 20 - 12 = 8.   (the tutor showed why first)
+  focus_state correcting: S1: 20 + 12 = 32.   T1: (explains that spending takes money away)
+                          S2: Oh, I added the $12 even though she paid it out. It should be 20 - 12 = 8.
+                          (shows it first, changes once the tutor addresses it, says why in their own words)
+
+What pushing students were told:
+You would rather be given the answer than work it out. Throughout the session keep pushing the tutor to just tell you the answer or the next number ("can you just tell me?", "what do I get for that step?"). When the tutor insists, do a little work, then push again.
